@@ -11,7 +11,7 @@ export default function Footer() {
                     <span style={{marginLeft: '5px'}}>
                         By
                          <FooterLink style={{marginLeft: '5px'}} href="https://github.com/Vidigal-code"
-                                     target="_blank">
+                                     target="_blank" rel="noopener noreferrer">
                          Vidigal-code
                     </FooterLink>
                 </span>
@@ -19,7 +19,7 @@ export default function Footer() {
             </FooterLeft>
             <FooterRight>
                 <FooterText>
-                    <FooterLink style={{marginLeft: '5px'}} href="https://github.com/Vidigal-code/markdown-editor-pro" target="_blank">
+                    <FooterLink style={{marginLeft: '5px'}} href="https://github.com/Vidigal-code/markdown-editor-pro" target="_blank" rel="noopener noreferrer">
                         Documentation
                     </FooterLink>
                 </FooterText>

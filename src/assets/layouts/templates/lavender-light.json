@@ -1,0 +1,27 @@
+{
+    "id": "lavender-light",
+    "name": "Lavender Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F9F7FF",
+        "primary": "#6A4BC4",
+        "secondary": "#ECE7FB",
+        "text": "#2B2440",
+        "textSecondary": "#625A7E",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#D9D0F2",
+        "error": "#BE2450",
+        "success": "#2B7346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(249, 247, 255, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(249, 247, 255, 0.92)"
+        }
+    }
+}

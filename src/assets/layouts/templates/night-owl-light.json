@@ -1,0 +1,27 @@
+{
+    "id": "night-owl-light",
+    "name": "Night Owl Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FBFBFB",
+        "primary": "#2A5DB8",
+        "secondary": "#F0F0F0",
+        "text": "#403F53",
+        "textSecondary": "#5F6673",
+        "cardBackground": "#F6F6F6",
+        "cardBorder": "#D9D9D9",
+        "error": "#C5302E",
+        "success": "#08705F"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(251, 251, 251, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(251, 251, 251, 0.92)"
+        }
+    }
+}

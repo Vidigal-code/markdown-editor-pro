@@ -1,0 +1,27 @@
+{
+    "id": "emerald-dark",
+    "name": "Emerald Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#06170F",
+        "primary": "#34D399",
+        "secondary": "#0D2A1D",
+        "text": "#DEF7EC",
+        "textSecondary": "#8FBCA6",
+        "cardBackground": "#0A2016",
+        "cardBorder": "#1A4532",
+        "error": "#FB7185",
+        "success": "#34D399"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(6, 23, 15, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(6, 23, 15, 0.92)"
+        }
+    }
+}

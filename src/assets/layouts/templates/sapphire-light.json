@@ -1,0 +1,27 @@
+{
+    "id": "sapphire-light",
+    "name": "Sapphire Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F5F8FF",
+        "primary": "#1D4ED8",
+        "secondary": "#E2EAFF",
+        "text": "#111C44",
+        "textSecondary": "#4C5A85",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#C6D4FB",
+        "error": "#BE123C",
+        "success": "#15703A"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(245, 248, 255, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(245, 248, 255, 0.92)"
+        }
+    }
+}

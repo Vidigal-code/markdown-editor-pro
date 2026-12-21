@@ -1,30 +1,6 @@
 import styled from 'styled-components';
-import {ThemeProps} from "../../../type/Interface.ts";
 
-export const ExampleListContainer = styled.div<ThemeProps>`
-    border-radius: 4px;
-    padding: 15px;
-    max-height: 400px;
-    overflow-y: auto;
-    background: ${(props) => props.theme.background};
-    text-align: center;
-    scrollbar-width: thin;
-    scrollbar-color: ${(props) => props.theme.scrollbarThumb} ${(props) => props.theme.scrollbarTrack};
-
-    ::-webkit-scrollbar {
-        width: 8px;
-    }
-
-    ::-webkit-scrollbar-track {
-        background-color: ${(props) => props.theme.scrollbarTrack};
-    }
-
-    ::-webkit-scrollbar-thumb {
-        background-color: ${(props) => props.theme.scrollbarThumb};
-    }
-`;
-
-export const CategoryTitle = styled.h3<ThemeProps>`
+export const CategoryTitle = styled.h3`
     color: ${(props) => props.theme.text};
     margin: 15px auto 8px auto;
     padding-bottom: 5px;
@@ -43,35 +19,9 @@ export const List = styled.ul`
     width: 90%;
 `;
 
-export const ListItem = styled.li<ThemeProps>`
-    padding: 8px 12px;
-    margin: 4px auto;
-    cursor: pointer;
-    border-radius: 4px;
-    transition: all 0.2s ease;
-    color: ${(props) => props.theme.text};
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    &:hover {
-        background-color: ${(props) => props.theme.secondary};
-        transform: translateX(5px);
-    }
-`;
-
-export const SubListItem = styled(ListItem)`
-    padding-left: 20px;
-    font-size: 0.9em;
-
-    &:hover {
-        transform: translateX(3px);
-    }
-`;
-
-export const Button = styled.button<ThemeProps>`
+export const Button = styled.button`
     background-color: ${(props) => props.theme.primary};
-    color: white;
+    color: ${({theme}) => theme.onPrimary};
     border: none;
     border-radius: 4px;
     padding: 5px 10px;
@@ -86,12 +36,13 @@ export const Button = styled.button<ThemeProps>`
 `;
 
 export const DeleteButton = styled(Button)`
-    background-color: #dc3545;
+    background-color: ${({theme}) => theme.error};
+    color: ${({theme}) => theme.onError};
     padding: 2px 5px;
     font-size: 0.7em;
 `;
 
-export const InputField = styled.input<ThemeProps>`
+export const InputField = styled.input`
     padding: 2px;
     margin: 5px auto;
     border: 1px solid ${(props) => props.theme.border};
@@ -105,7 +56,7 @@ export const InputField = styled.input<ThemeProps>`
     &:focus {
         border-color: ${({theme}) => theme.primary};
         outline: none;
-        box-shadow: 0 0 0 2px rgb(99, 168, 241);
+        box-shadow: 0 0 0 2px ${({theme}) => theme.primary};
     }
 `;
 
@@ -117,13 +68,14 @@ export const FormContainer = styled.div`
     text-align: center;
 `;
 
-export const FormTitle = styled.h4<ThemeProps>`
+export const FormTitle = styled.h4`
     color: ${(props) => props.theme.text};
     margin: 0 0 10px 0;
     text-align: center;
 `;
 
 export const ButtonContainer = styled.div`
+    flex-wrap: wrap;
     display: flex;
     justify-content: center;
     margin-top: 10px;
@@ -131,8 +83,6 @@ export const ButtonContainer = styled.div`
 `;
 
 export const ErrorMessage = styled.div`
-    color: red;
+    color: ${({theme}) => theme.error};
     margin: 10px 0;
 `;
-
-

@@ -1,0 +1,27 @@
+{
+    "id": "solarized-dark",
+    "name": "Solarized Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#002B36",
+        "primary": "#4AA8E8",
+        "secondary": "#073642",
+        "text": "#EEE8D5",
+        "textSecondary": "#93A1A1",
+        "cardBackground": "#073642",
+        "cardBorder": "#1F4F5C",
+        "error": "#FF7B72",
+        "success": "#A3B800"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(0, 43, 54, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(0, 43, 54, 0.92)"
+        }
+    }
+}

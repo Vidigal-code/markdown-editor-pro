@@ -1,20 +1,16 @@
-import {ChangeEvent} from 'react';
-import {EditorProps, TranslationData} from "../../type/Interface.ts";
-import translations from "../../assets/lang/index.ts";
-import {EditorContainer} from "./styleds/editor.styles.ts";
+import translations from '../../assets/lang/index.ts';
+import type {EditorProps} from '../../type/Interface.ts';
+import {EditorContainer} from './styleds/editor.styles.ts';
 
-export default function Editor({markdown, onChange, language}: EditorProps) {
-    const langData = translations[language] as TranslationData;
-
-    const handleChange = (e: ChangeEvent<HTMLTextAreaElement>) => {
-        onChange(e.target.value);
-    };
+export default function Editor({markdown, onChange, language}: Readonly<EditorProps>) {
+    const placeholder = translations[language].textAreaPlaceholderEditor;
 
     return (
         <EditorContainer
             value={markdown}
-            onChange={handleChange}
-            placeholder={langData.textAreaPlaceholderEditor}
+            onChange={(event) => onChange(event.target.value)}
+            placeholder={placeholder}
+            aria-label={placeholder}
         />
     );
 }

@@ -1,0 +1,27 @@
+{
+    "id": "monokai-light",
+    "name": "Monokai Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FAFAF5",
+        "primary": "#4E7200",
+        "secondary": "#EDEDE2",
+        "text": "#272822",
+        "textSecondary": "#63614F",
+        "cardBackground": "#F2F2E9",
+        "cardBorder": "#D8D8C8",
+        "error": "#C4145A",
+        "success": "#4E7200"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(250, 250, 245, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(250, 250, 245, 0.92)"
+        }
+    }
+}

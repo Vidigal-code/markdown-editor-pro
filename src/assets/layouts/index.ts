@@ -1,8 +1,9 @@
-import layoutsConfigData from './layoutsConfig.json';
+import layoutsConfigData from './config.json';
 import type {Language} from '../../type/Interface.ts';
-import {darkTheme, lightTheme, type AppTheme} from '../../type/themes.ts';
+import type {AppTheme} from '../../type/themes.ts';
+import {getReadableTextColor} from '../../utils/color.ts';
 
-type LayoutMode = 'light' | 'dark';
+export type LayoutMode = 'light' | 'dark';
 
 interface LayoutTemplate {
     id: string;
@@ -15,6 +16,7 @@ interface LayoutTemplate {
         textSecondary: string;
         cardBackground: string;
         cardBorder: string;
+        error: string;
     };
     components?: {
         header?: { backgroundColor?: string };
@@ -34,22 +36,14 @@ export interface LayoutConfigItem {
 }
 
 interface LayoutsConfig {
-    HideThemeSelector: boolean;
-    LangDefault: Language;
-    ThemeDefault: string;
+    hideThemeSelector: boolean;
+    langDefault: Language;
+    themeDefault: string;
     layouts: LayoutConfigItem[];
 }
 
 const layoutsConfig = layoutsConfigData as LayoutsConfig;
-const templateModules = import.meta.glob('./templates/*.json', {eager: true, import: 'default'}) as Record<string, LayoutTemplate>;
-
-const templatesByFile = Object.entries(templateModules).reduce<Record<string, LayoutTemplate>>((acc, [path, template]) => {
-    const fileName = path.split('/').pop();
-    if (fileName) {
-        acc[`templates/${fileName}`] = template;
-    }
-    return acc;
-}, {});
+const templateModules = import.meta.glob<LayoutTemplate>('./templates/*.json', {eager: true, import: 'default'});
 
 const sanitizeReference = (reference: string | undefined): string | null => {
     if (!reference) return null;
@@ -62,9 +56,9 @@ const getLayoutReferenceKey = (layout: LayoutConfigItem): string => {
     return sanitizeReference(layout.id) ?? layout.id.toLowerCase();
 };
 
-export const getHideThemeSelector = (): boolean => layoutsConfig.HideThemeSelector;
+export const getHideThemeSelector = (): boolean => layoutsConfig.hideThemeSelector;
 
-export const getDefaultLanguage = (): Language => layoutsConfig.LangDefault;
+export const getDefaultLanguage = (): Language => layoutsConfig.langDefault;
 
 export const getAllLayouts = (): LayoutConfigItem[] => layoutsConfig.layouts;
 
@@ -72,7 +66,7 @@ export const getLayoutById = (layoutId: string): LayoutConfigItem | undefined =>
     layoutsConfig.layouts.find((layout) => layout.id === layoutId);
 
 export const getDefaultLayout = (): LayoutConfigItem =>
-    getLayoutById(layoutsConfig.ThemeDefault) ?? layoutsConfig.layouts[0];
+    getLayoutById(layoutsConfig.themeDefault) ?? layoutsConfig.layouts[0];
 
 export const getInitialLayoutId = (savedLayoutId: string | null): string => {
     if (savedLayoutId && getLayoutById(savedLayoutId)) {
@@ -101,10 +95,7 @@ export const getSelectableLayoutsByMode = (mode: LayoutMode): LayoutConfigItem[]
         grouped.set(key, current);
     });
 
-    return Array.from(grouped.values()).map((group) => {
-        const preferred = group.find((layout) => layout.mode === mode);
-        return preferred ?? group[0];
-    });
+    return Array.from(grouped.values(), (group) => group.find((layout) => layout.mode === mode) ?? group[0]);
 };
 
 export const resolveLayoutIdForModeSwitch = (layoutId: string, targetMode: LayoutMode): string => {
@@ -115,44 +106,33 @@ export const resolveLayoutIdForModeSwitch = (layoutId: string, targetMode: Layou
     return modeMatch?.id ?? getDefaultLayout().id;
 };
 
-const fallbackThemeByMode: Record<LayoutMode, AppTheme> = {
-    dark: darkTheme,
-    light: lightTheme,
-};
-
-const mapTemplateToTheme = (template: LayoutTemplate): AppTheme => {
-    const colors = template.colors;
-    const headerBackground = template.components?.header?.backgroundColor ?? colors.background;
-    const footerBackground = template.components?.footer?.backgroundColor ?? colors.background;
-
-    return {
-        codebackground: colors.cardBackground,
-        prebackground: colors.cardBackground,
-        backgroundfooter: footerBackground,
-        backgroundheader: headerBackground,
-        background: colors.background,
-        text: colors.text,
-        primary: colors.primary,
-        secondary: colors.secondary,
-        border: colors.cardBorder,
-        scrollbar: colors.primary,
-        scrollbarThumb: colors.cardBorder,
-        scrollbarTrack: colors.background,
-        blockquote: colors.textSecondary,
-        codeBackground: colors.cardBackground,
-        codeText: colors.text,
-        linka: colors.primary,
-    };
-};
+const mapTemplateToTheme = ({colors, components}: LayoutTemplate): AppTheme => ({
+    background: colors.background,
+    headerBackground: components?.header?.backgroundColor ?? colors.background,
+    footerBackground: components?.footer?.backgroundColor ?? colors.background,
+    text: colors.text,
+    primary: colors.primary,
+    onPrimary: getReadableTextColor(colors.primary),
+    secondary: colors.secondary,
+    border: colors.cardBorder,
+    scrollbar: colors.primary,
+    scrollbarThumb: colors.cardBorder,
+    scrollbarTrack: colors.background,
+    blockquote: colors.textSecondary,
+    codeBackground: colors.cardBackground,
+    codeText: colors.text,
+    link: colors.primary,
+    error: colors.error,
+    onError: getReadableTextColor(colors.error),
+});
 
 export const getThemeByLayoutId = (layoutId: string): AppTheme => {
     const layout = getLayoutById(layoutId) ?? getDefaultLayout();
-    const template = templatesByFile[layout.file];
+    const template = templateModules[`./${layout.file}`];
 
     if (!template) {
-        return fallbackThemeByMode[layout.mode];
+        throw new Error(`Template "${layout.file}" not found for layout "${layout.id}"`);
     }
 
     return mapTemplateToTheme(template);
 };
-

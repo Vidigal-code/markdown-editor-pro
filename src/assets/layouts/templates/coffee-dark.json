@@ -1,0 +1,27 @@
+{
+    "id": "coffee-dark",
+    "name": "Coffee Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1E1613",
+        "primary": "#D9A066",
+        "secondary": "#30241F",
+        "text": "#F0E4D8",
+        "textSecondary": "#B9A595",
+        "cardBackground": "#271D19",
+        "cardBorder": "#4A3930",
+        "error": "#F28779",
+        "success": "#A9C77D"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(30, 22, 19, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(30, 22, 19, 0.92)"
+        }
+    }
+}

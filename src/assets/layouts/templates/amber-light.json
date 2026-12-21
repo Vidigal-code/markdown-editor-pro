@@ -1,0 +1,27 @@
+{
+    "id": "amber-light",
+    "name": "Amber Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FFFBF0",
+        "primary": "#8F5200",
+        "secondary": "#FDF0CF",
+        "text": "#36260A",
+        "textSecondary": "#705A33",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#F0DCAC",
+        "error": "#B3261E",
+        "success": "#5B6B00"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(255, 251, 240, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(255, 251, 240, 0.92)"
+        }
+    }
+}

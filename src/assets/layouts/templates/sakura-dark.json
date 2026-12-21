@@ -1,0 +1,27 @@
+{
+    "id": "sakura-dark",
+    "name": "Sakura Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#211620",
+        "primary": "#F5A3C0",
+        "secondary": "#35232F",
+        "text": "#FAE9F0",
+        "textSecondary": "#C4A5B4",
+        "cardBackground": "#2A1C27",
+        "cardBorder": "#523748",
+        "error": "#FF7F8F",
+        "success": "#9AD6A8"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(33, 22, 32, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(33, 22, 32, 0.92)"
+        }
+    }
+}

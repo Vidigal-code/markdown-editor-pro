@@ -1,0 +1,27 @@
+{
+    "id": "desert-dark",
+    "name": "Desert Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#211913",
+        "primary": "#E88D5D",
+        "secondary": "#35281E",
+        "text": "#F6E9DA",
+        "textSecondary": "#C2AC96",
+        "cardBackground": "#2A2018",
+        "cardBorder": "#544030",
+        "error": "#FF7F7F",
+        "success": "#B5C77A"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(33, 25, 19, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(33, 25, 19, 0.92)"
+        }
+    }
+}

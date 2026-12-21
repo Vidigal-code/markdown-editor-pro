@@ -1,48 +1,32 @@
-import React from 'react';
-import {Example, ExampleListProps, TranslationData} from "../../type/Interface.ts";
-import DOMPurify from 'dompurify';
-import translations from "../../assets/lang/index.ts";
-import {CategoryTitle, ExampleListContainer, List, SubListItem} from "./styleds/exampleList.styles.ts";
+import translations from '../../assets/lang/index.ts';
+import type {ExampleListProps} from '../../type/Interface.ts';
+import {CategoryTitle, ExampleButton, ExampleItem, ExampleListContainer, List} from './styleds/exampleList.styles.ts';
 
-
-const ExampleList: React.FC<ExampleListProps> = ({examples, onSelect, language}) => {
-
-    const langData = translations[language] as TranslationData;
-
-    if (!examples || !Array.isArray(examples)) {
-        return <ExampleListContainer>
-            <div>{langData.textExamples.textNoexamplesAvailable}</div>
-        </ExampleListContainer>;
+export default function ExampleList({examples, onSelect, language}: Readonly<ExampleListProps>) {
+    if (examples.length === 0) {
+        return (
+            <ExampleListContainer>
+                {translations[language].textExamples.textNoexamplesAvailable}
+            </ExampleListContainer>
+        );
     }
-
-    const handleSelect = (item: Example) => {
-        const sanitizedExampleToLoad = {
-            ...item,
-            "example-file": DOMPurify.sanitize(item["example-file"] || item["example-text"])
-        };
-
-        onSelect(sanitizedExampleToLoad);
-    };
 
     return (
         <ExampleListContainer>
             {examples.map((category) => (
-                <div key={`category-${category.id}`}>
+                <div key={category.id}>
                     <CategoryTitle>{category.category}</CategoryTitle>
                     <List>
                         {category.items.map((item) => (
-                            <SubListItem
-                                key={`example-${item.id}`}
-                                onClick={() => handleSelect(item)}
-                            >
-                                {item.title}
-                            </SubListItem>
+                            <ExampleItem key={item.id}>
+                                <ExampleButton type="button" onClick={() => onSelect(item)}>
+                                    {item.title}
+                                </ExampleButton>
+                            </ExampleItem>
                         ))}
                     </List>
                 </div>
             ))}
         </ExampleListContainer>
     );
-};
-
-export default ExampleList;
+}

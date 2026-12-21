@@ -1,0 +1,756 @@
+{
+    "hideThemeSelector": false,
+    "langDefault": "en",
+    "themeDefault": "aurora-dark",
+    "layouts": [
+        {
+            "id": "matrix-dark",
+            "name": "Matrix Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/matrix-dark.json",
+            "preview": "Dark theme with neon green accents inspired by The Matrix",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "matrix-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "matrix-light",
+            "name": "Matrix Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/matrix-light.json",
+            "preview": "Light theme with green accents inspired by The Matrix",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "matrix-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "default",
+            "name": "Default Theme",
+            "author": "Kauan Vidigal",
+            "file": "templates/default.json",
+            "preview": "Clean and minimal default theme",
+            "supportsLightAndDarkModes": false,
+            "mode": "light"
+        },
+        {
+            "id": "github-dark",
+            "name": "GitHub Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/github-dark.json",
+            "preview": "GitHub-inspired dark theme",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "github-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "github-light",
+            "name": "GitHub Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/github-light.json",
+            "preview": "GitHub-inspired light theme",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "github-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "cyberpunk-dark",
+            "name": "Cyberpunk Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/cyberpunk-dark.json",
+            "preview": "Futuristic dark theme with neon pink and cyan accents",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "cyberpunk-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "cyberpunk-light",
+            "name": "Cyberpunk Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/cyberpunk-light.json",
+            "preview": "Futuristic light theme with bright pink and cyan accents",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "cyberpunk-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "aurora-dark",
+            "name": "Aurora Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/aurora-dark.json",
+            "preview": "Modern dark theme with purple + cyan accents and glassy cards",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "aurora-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "aurora-light",
+            "name": "Aurora Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/aurora-light.json",
+            "preview": "Modern light theme with purple + teal accents and soft shadows",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "aurora-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "nord-dark",
+            "name": "Nord Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/nord-dark.json",
+            "preview": "Calm Nord-inspired dark theme (icy blues, low contrast glare)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "nord-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "nord-light",
+            "name": "Nord Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/nord-light.json",
+            "preview": "Calm Nord-inspired light theme (clean, readable, modern)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "nord-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "sunset-dark",
+            "name": "Sunset Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/sunset-dark.json",
+            "preview": "Warm dark theme with orange + pink accents (sunset vibe)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "sunset-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "sunset-light",
+            "name": "Sunset Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/sunset-light.json",
+            "preview": "Warm light theme with orange + rose accents (soft, modern UI)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "sunset-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "mono-dark",
+            "name": "Mono Pro Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/mono-dark.json",
+            "preview": "Minimal dark theme with lime accent and high readability",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "mono-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "mono-light",
+            "name": "Mono Pro Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/mono-light.json",
+            "preview": "Minimal light theme with lime accent and clean surfaces",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "mono-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "dracula-dark",
+            "name": "Dracula Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/dracula-dark.json",
+            "preview": "Dracula-inspired palette with purple accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "dracula-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "dracula-light",
+            "name": "Dracula Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/dracula-light.json",
+            "preview": "Dracula-inspired palette with purple accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "dracula-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "solarized-dark",
+            "name": "Solarized Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/solarized-dark.json",
+            "preview": "Solarized-inspired palette with precise blue accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "solarized-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "solarized-light",
+            "name": "Solarized Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/solarized-light.json",
+            "preview": "Solarized-inspired palette with precise blue accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "solarized-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "gruvbox-dark",
+            "name": "Gruvbox Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/gruvbox-dark.json",
+            "preview": "Retro groove palette with warm amber accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "gruvbox-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "gruvbox-light",
+            "name": "Gruvbox Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/gruvbox-light.json",
+            "preview": "Retro groove palette with warm amber accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "gruvbox-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "tokyo-night-dark",
+            "name": "Tokyo Night Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/tokyo-night-dark.json",
+            "preview": "Tokyo at night palette with electric blue accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "tokyo-night-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "tokyo-night-light",
+            "name": "Tokyo Night Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/tokyo-night-light.json",
+            "preview": "Tokyo at night palette with electric blue accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "tokyo-night-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "catppuccin-dark",
+            "name": "Catppuccin Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/catppuccin-dark.json",
+            "preview": "Soothing pastel palette with mauve accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "catppuccin-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "catppuccin-light",
+            "name": "Catppuccin Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/catppuccin-light.json",
+            "preview": "Soothing pastel palette with mauve accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "catppuccin-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "one-dark",
+            "name": "One Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/one-dark.json",
+            "preview": "Atom One-inspired palette with balanced blue accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "one-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "one-light",
+            "name": "One Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/one-light.json",
+            "preview": "Atom One-inspired palette with balanced blue accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "one-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "monokai-dark",
+            "name": "Monokai Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/monokai-dark.json",
+            "preview": "Monokai-inspired palette with vivid lime and olive tones (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "monokai-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "monokai-light",
+            "name": "Monokai Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/monokai-light.json",
+            "preview": "Monokai-inspired palette with vivid lime and olive tones (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "monokai-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "rose-pine-dark",
+            "name": "Rosé Pine Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/rose-pine-dark.json",
+            "preview": "Natural pine, faux fur and soft rose accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "rose-pine-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "rose-pine-light",
+            "name": "Rosé Pine Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/rose-pine-light.json",
+            "preview": "Natural pine, faux fur and soft rose accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "rose-pine-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "everforest-dark",
+            "name": "Everforest Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/everforest-dark.json",
+            "preview": "Comfortable green forest palette with low glare (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "everforest-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "everforest-light",
+            "name": "Everforest Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/everforest-light.json",
+            "preview": "Comfortable green forest palette with low glare (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "everforest-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "ayu-dark",
+            "name": "Ayu Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/ayu-dark.json",
+            "preview": "Ayu-inspired palette with bright golden accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "ayu-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "ayu-light",
+            "name": "Ayu Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/ayu-light.json",
+            "preview": "Ayu-inspired palette with bright golden accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "ayu-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "material-dark",
+            "name": "Material Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/material-dark.json",
+            "preview": "Material-inspired palette with teal accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "material-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "material-light",
+            "name": "Material Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/material-light.json",
+            "preview": "Material-inspired palette with teal accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "material-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "palenight-dark",
+            "name": "Palenight Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/palenight-dark.json",
+            "preview": "Elegant violet-blue palette with lilac accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "palenight-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "palenight-light",
+            "name": "Palenight Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/palenight-light.json",
+            "preview": "Elegant violet-blue palette with lilac accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "palenight-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "night-owl-dark",
+            "name": "Night Owl Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/night-owl-dark.json",
+            "preview": "Deep navy palette tuned for late-night writing (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "night-owl-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "night-owl-light",
+            "name": "Night Owl Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/night-owl-light.json",
+            "preview": "Deep navy palette tuned for late-night writing (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "night-owl-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "synthwave-dark",
+            "name": "Synthwave Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/synthwave-dark.json",
+            "preview": "Retro 80s palette with hot neon pink accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "synthwave-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "synthwave-light",
+            "name": "Synthwave Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/synthwave-light.json",
+            "preview": "Retro 80s palette with hot neon pink accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "synthwave-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "kanagawa-dark",
+            "name": "Kanagawa Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/kanagawa-dark.json",
+            "preview": "Ink-wash palette inspired by Hokusai's great wave (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "kanagawa-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "kanagawa-light",
+            "name": "Kanagawa Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/kanagawa-light.json",
+            "preview": "Ink-wash palette inspired by Hokusai's great wave (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "kanagawa-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "horizon-dark",
+            "name": "Horizon Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/horizon-dark.json",
+            "preview": "Warm horizon palette with coral accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "horizon-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "horizon-light",
+            "name": "Horizon Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/horizon-light.json",
+            "preview": "Warm horizon palette with coral accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "horizon-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "ocean-dark",
+            "name": "Ocean Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/ocean-dark.json",
+            "preview": "Deep sea palette with cyan accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "ocean-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "ocean-light",
+            "name": "Ocean Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/ocean-light.json",
+            "preview": "Deep sea palette with cyan accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "ocean-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "forest-dark",
+            "name": "Forest Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/forest-dark.json",
+            "preview": "Dense woodland palette with leaf green accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "forest-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "forest-light",
+            "name": "Forest Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/forest-light.json",
+            "preview": "Dense woodland palette with leaf green accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "forest-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "lavender-dark",
+            "name": "Lavender Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/lavender-dark.json",
+            "preview": "Calm lavender palette with violet accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "lavender-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "lavender-light",
+            "name": "Lavender Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/lavender-light.json",
+            "preview": "Calm lavender palette with violet accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "lavender-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "coffee-dark",
+            "name": "Coffee Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/coffee-dark.json",
+            "preview": "Roasted coffee palette with caramel accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "coffee-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "coffee-light",
+            "name": "Coffee Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/coffee-light.json",
+            "preview": "Roasted coffee palette with caramel accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "coffee-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "sakura-dark",
+            "name": "Sakura Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/sakura-dark.json",
+            "preview": "Cherry blossom palette with delicate pink accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "sakura-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "sakura-light",
+            "name": "Sakura Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/sakura-light.json",
+            "preview": "Cherry blossom palette with delicate pink accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "sakura-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "emerald-dark",
+            "name": "Emerald Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/emerald-dark.json",
+            "preview": "Polished emerald palette with jewel green accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "emerald-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "emerald-light",
+            "name": "Emerald Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/emerald-light.json",
+            "preview": "Polished emerald palette with jewel green accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "emerald-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "ruby-dark",
+            "name": "Ruby Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/ruby-dark.json",
+            "preview": "Rich ruby palette with deep red accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "ruby-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "ruby-light",
+            "name": "Ruby Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/ruby-light.json",
+            "preview": "Rich ruby palette with deep red accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "ruby-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "sapphire-dark",
+            "name": "Sapphire Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/sapphire-dark.json",
+            "preview": "Brilliant sapphire palette with royal blue accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "sapphire-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "sapphire-light",
+            "name": "Sapphire Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/sapphire-light.json",
+            "preview": "Brilliant sapphire palette with royal blue accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "sapphire-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "amber-dark",
+            "name": "Amber Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/amber-dark.json",
+            "preview": "Vintage terminal palette with glowing amber accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "amber-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "amber-light",
+            "name": "Amber Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/amber-light.json",
+            "preview": "Vintage terminal palette with glowing amber accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "amber-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "slate-dark",
+            "name": "Slate Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/slate-dark.json",
+            "preview": "Neutral slate palette with understated steel accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "slate-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "slate-light",
+            "name": "Slate Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/slate-light.json",
+            "preview": "Neutral slate palette with understated steel accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "slate-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "mint-dark",
+            "name": "Mint Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/mint-dark.json",
+            "preview": "Fresh mint palette with crisp aqua accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "mint-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "mint-light",
+            "name": "Mint Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/mint-light.json",
+            "preview": "Fresh mint palette with crisp aqua accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "mint-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "desert-dark",
+            "name": "Desert Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/desert-dark.json",
+            "preview": "Sun-baked desert palette with terracotta accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "desert-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "desert-light",
+            "name": "Desert Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/desert-light.json",
+            "preview": "Sun-baked desert palette with terracotta accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "desert-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "midnight-dark",
+            "name": "Midnight Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/midnight-dark.json",
+            "preview": "Near-black midnight palette with indigo accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "midnight-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "midnight-light",
+            "name": "Midnight Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/midnight-light.json",
+            "preview": "Near-black midnight palette with indigo accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "midnight-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "arctic-dark",
+            "name": "Arctic Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/arctic-dark.json",
+            "preview": "Glacial palette with clear ice blue accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "arctic-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "arctic-light",
+            "name": "Arctic Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/arctic-light.json",
+            "preview": "Glacial palette with clear ice blue accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "arctic-1-light",
+            "mode": "light"
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "id": "mint-dark",
+    "name": "Mint Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#0D1B1A",
+        "primary": "#5EEAD4",
+        "secondary": "#173130",
+        "text": "#E2F8F5",
+        "textSecondary": "#97BDB8",
+        "cardBackground": "#122423",
+        "cardBorder": "#28504C",
+        "error": "#FB8A98",
+        "success": "#86EFAC"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(13, 27, 26, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(13, 27, 26, 0.92)"
+        }
+    }
+}

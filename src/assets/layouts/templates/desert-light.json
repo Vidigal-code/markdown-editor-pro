@@ -1,0 +1,27 @@
+{
+    "id": "desert-light",
+    "name": "Desert Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FCF6EC",
+        "primary": "#A3451C",
+        "secondary": "#F3E6D1",
+        "text": "#3B2818",
+        "textSecondary": "#735C47",
+        "cardBackground": "#FFFDF8",
+        "cardBorder": "#E3D0B3",
+        "error": "#B3202A",
+        "success": "#5B6B1C"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(252, 246, 236, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(252, 246, 236, 0.92)"
+        }
+    }
+}

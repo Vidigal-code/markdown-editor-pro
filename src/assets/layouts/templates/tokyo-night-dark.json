@@ -1,0 +1,27 @@
+{
+    "id": "tokyo-night-dark",
+    "name": "Tokyo Night Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1A1B26",
+        "primary": "#7AA2F7",
+        "secondary": "#24283B",
+        "text": "#C0CAF5",
+        "textSecondary": "#9AA5CE",
+        "cardBackground": "#1F2335",
+        "cardBorder": "#3B4261",
+        "error": "#F7768E",
+        "success": "#9ECE6A"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(26, 27, 38, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(26, 27, 38, 0.92)"
+        }
+    }
+}

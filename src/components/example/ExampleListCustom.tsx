@@ -1,255 +1,175 @@
-import React, {useState} from 'react';
-import {Category, CustomExample, ExampleListCustomProps, TranslationData} from "../../type/Interface.ts";
-import DOMPurify from 'dompurify';
-import translations from "../../assets/lang/index.ts";
+import {useState} from 'react';
+import translations from '../../assets/lang/index.ts';
+import {useCustomExamples} from '../../hooks/useCustomExamples.ts';
+import type {ExampleListCustomProps} from '../../type/Interface.ts';
+import {pickRandom} from '../../utils/random.ts';
+import InlineForm from './InlineForm.tsx';
+import {ExampleButton, ExampleItem, ExampleListContainer} from './styleds/exampleList.styles.ts';
 import {
     Button,
     ButtonContainer,
     CategoryTitle,
     DeleteButton,
     ErrorMessage,
-    ExampleListContainer,
     FormContainer,
-    FormTitle,
     InputField,
-    List,
-    SubListItem
-} from "./styleds/exampleListCustom.styles.ts";
+    List
+} from './styleds/exampleListCustom.styles.ts';
 
-const ExampleListCustom: React.FC<ExampleListCustomProps> = ({
-                                                                 examples: initialExamples,
-                                                                 onSelect,
-                                                                 markdown,
-                                                                 language
-                                                             }) => {
+type OpenForm = { type: 'category' } | { type: 'item'; categoryId: number };
 
-    const [examples, setExamples] = useState<Category[]>(() => {
-        const cachedExamples = localStorage.getItem('customExamples');
-        if (cachedExamples) {
-            try {
-                return JSON.parse(cachedExamples) as Category[];
-            } catch {
-                return initialExamples || [];
-            }
-        }
-        return initialExamples || [];
-    });
-    const [showAddCategory, setShowAddCategory] = useState(false);
-    const [showAddItem, setShowAddItem] = useState<number | null>(null);
-    const [newCategory, setNewCategory] = useState('');
-    const [newItem, setNewItem] = useState({title: '', code: ''});
+export default function ExampleListCustom({
+                                              examples,
+                                              onSelect,
+                                              markdown,
+                                              language
+                                          }: Readonly<ExampleListCustomProps>) {
+    const {
+        categories,
+        restoreAll,
+        clear,
+        addCategory,
+        deleteCategory,
+        addItem,
+        deleteItem
+    } = useCustomExamples(examples);
+    const [isEditing, setIsEditing] = useState(false);
+    const [openForm, setOpenForm] = useState<OpenForm | null>(null);
     const [searchCategory, setSearchCategory] = useState('');
     const [errorMessage, setErrorMessage] = useState('');
+    const {textExamples} = translations[language];
 
+    const closeForm = (): void => setOpenForm(null);
 
-    const langData = translations[language] as TranslationData;
-
-    const saveToCache = (updatedExamples: Category[]) => {
-        localStorage.setItem('customExamples', JSON.stringify(updatedExamples));
-        setExamples(updatedExamples);
+    const toggleEditing = (): void => {
+        setIsEditing((previous) => !previous);
+        closeForm();
     };
 
-    const AllCacheExample = () => {
-        localStorage.removeItem('customExamples');
-        setExamples(initialExamples || []);
-    };
+    const handleRandom = (): void => {
+        const searchTerm = searchCategory.trim().toLowerCase();
+        if (!searchTerm) return;
 
-    const Clean = () => {
-        localStorage.removeItem('customExamples');
-        setExamples([]);
-    };
-
-    const handleSelect = (item: CustomExample) => {
-        const exampleToLoad = {
-            ...item,
-            "example-file": item["example-file"] || item["example-text"]
-        };
-        onSelect(exampleToLoad);
-    };
-
-    const handleAddCategory = () => {
-        const sanitizedCategory = DOMPurify.sanitize(newCategory.trim());
-        if (!sanitizedCategory) return;
-
-        const newCategoryObj: Category = {
-            id: examples.length > 0 ? Math.max(...examples.map(c => c.id)) + 1 : 0,
-            category: sanitizedCategory,
-            items: []
-        };
-
-        const updatedExamples = [...examples, newCategoryObj];
-        saveToCache(updatedExamples);
-        setNewCategory('');
-        setShowAddCategory(false);
-    };
-
-    const handleAddItem = (categoryId: number) => {
-        const sanitizedTitle = DOMPurify.sanitize(newItem.title.trim());
-        const sanitizedCode = DOMPurify.sanitize(newItem.code || markdown);
-
-        if (!sanitizedTitle) return;
-
-        const updatedExamples = examples.map(category => {
-            if (category.id === categoryId) {
-                const newItemObj: CustomExample = {
-                    id: category.items.length > 0 ? Math.max(...category.items.map(i => i.id)) + 1 : 0,
-                    title: sanitizedTitle,
-                    "example-text": sanitizedCode,
-                    "example-file": ""
-                };
-                return {
-                    ...category,
-                    items: [...category.items, newItemObj]
-                };
-            }
-            return category;
-        });
-
-        saveToCache(updatedExamples);
-        setNewItem({title: '', code: ''});
-        setShowAddItem(null);
-    };
-
-    const handleDeleteCategory = (categoryId: number) => {
-        const updatedExamples = examples.filter(category => category.id !== categoryId);
-        saveToCache(updatedExamples);
-    };
-
-    const handleDeleteItem = (categoryId: number, itemId: number) => {
-        const updatedExamples = examples.map(category => {
-            if (category.id === categoryId) {
-                return {
-                    ...category,
-                    items: category.items.filter(item => item.id !== itemId)
-                };
-            }
-            return category;
-        });
-
-        saveToCache(updatedExamples);
-    };
-
-    const handleRandom = () => {
-        const categoryName = searchCategory.trim();
-        if (!categoryName) return;
-
-        const foundCategory = examples.find(
-            (cat) =>
-                cat.category.toLowerCase() === categoryName.toLowerCase()
-        );
-
-        if (!foundCategory) {
-            setErrorMessage(langData?.textExamples.textCategoryNotFound);
+        const category = categories.find((entry) => entry.category.toLowerCase() === searchTerm);
+        if (!category) {
+            setErrorMessage(textExamples.textCategoryNotFound);
             return;
         }
 
-        if (foundCategory.items.length === 0) {
-            setErrorMessage('');
+        const example = pickRandom(category.items);
+        if (!example) {
+            setErrorMessage(textExamples.textNoexamplesInCategory);
             return;
         }
 
-        const randomItem =
-            foundCategory.items[Math.floor(Math.random() * foundCategory.items.length)];
-        onSelect(randomItem);
+        onSelect(example);
         setErrorMessage('');
     };
 
-    const [isEdit, setEdit] = React.useState(false);
-
-
     return (
         <ExampleListContainer>
-
-            <ButtonContainer style={{marginBottom: '35px'}}>
-                <Button
-                    onClick={() => setEdit(!isEdit)}>{isEdit ? langData.textExamples.textSaveEdit : langData.textExamples.textEdit}</Button>
-
-
-                {isEdit ? (<>
-                    <Button onClick={() => setShowAddCategory(true)}>{langData?.textExamples.textAddCategory}</Button>
-                </>) : (
+            <ButtonContainer>
+                <Button type="button" onClick={toggleEditing}>
+                    {isEditing ? textExamples.textSaveEdit : textExamples.textEdit}
+                </Button>
+                {isEditing ? (
+                    <Button type="button" onClick={() => setOpenForm({type: 'category'})}>
+                        {textExamples.textAddCategory}
+                    </Button>
+                ) : (
                     <>
-                        <Button onClick={AllCacheExample}>{langData?.textExamples.textAllExamples}</Button>
-                        <Button onClick={Clean}>{langData?.textExamples.textClean}</Button>
+                        <Button type="button" onClick={restoreAll}>{textExamples.textAllExamples}</Button>
+                        <Button type="button" onClick={clear}>{textExamples.textClean}</Button>
                     </>
                 )}
             </ButtonContainer>
 
-            {showAddCategory && (
-                <FormContainer>
-                    <FormTitle>{langData?.textExamples.textAddNewCategory}</FormTitle>
-                    <InputField
-                        type="text"
-                        placeholder={langData?.textExamples.textCategoryName}
-                        value={newCategory}
-                        onChange={(e) => setNewCategory(e.target.value)}
-                    />
-                    {isEdit && (<ButtonContainer>
-                        <Button onClick={handleAddCategory}>{langData?.textExamples.textSave}</Button>
-                        <Button onClick={() => setShowAddCategory(false)}>{langData?.textExamples.textCancel}</Button>
-                    </ButtonContainer>)}
-                </FormContainer>
+            {openForm?.type === 'category' && (
+                <InlineForm
+                    title={textExamples.textAddNewCategory}
+                    placeholder={textExamples.textCategoryName}
+                    submitLabel={textExamples.textSave}
+                    cancelLabel={textExamples.textCancel}
+                    onSubmit={(name) => {
+                        addCategory(name);
+                        closeForm();
+                    }}
+                    onCancel={closeForm}
+                />
             )}
 
-            {examples.map((category) => (
-                <div key={`category-${category.id}`}>
+            {categories.map((category) => (
+                <div key={category.id}>
                     <CategoryTitle>
                         {category.category}
-                        <div>
-                            {isEdit && (<>  <Button
-                                onClick={() => setShowAddItem(category.id)}>{langData?.textExamples.textAddItem}</Button>
-                                <DeleteButton onClick={() => handleDeleteCategory(category.id)}>×</DeleteButton></>)}
-                        </div>
+                        {isEditing && (
+                            <div>
+                                <Button
+                                    type="button"
+                                    onClick={() => setOpenForm({type: 'item', categoryId: category.id})}
+                                >
+                                    {textExamples.textAddItem}
+                                </Button>
+                                <DeleteButton
+                                    type="button"
+                                    aria-label={`${textExamples.textDelete}: ${category.category}`}
+                                    onClick={() => deleteCategory(category.id)}
+                                >
+                                    ×
+                                </DeleteButton>
+                            </div>
+                        )}
                     </CategoryTitle>
 
-                    {showAddItem === category.id && (
-                        <FormContainer>
-                            <FormTitle>{langData?.textExamples.textAddNewItem}</FormTitle>
-                            <InputField
-                                type="text"
-                                placeholder={langData?.textExamples.textItemTitle}
-                                value={newItem.title}
-                                onChange={(e) => setNewItem({...newItem, title: e.target.value})}
-                            />
-                            <ButtonContainer>
-                                <Button onClick={() => handleAddItem(category.id)}>
-                                    {langData?.textExamples.textSaveCurrentEditorContent}
-                                </Button>
-                                <Button
-                                    onClick={() => setShowAddItem(null)}>{langData?.textExamples.textCancel}</Button>
-                            </ButtonContainer>
-                        </FormContainer>
+                    {openForm?.type === 'item' && openForm.categoryId === category.id && (
+                        <InlineForm
+                            title={textExamples.textAddNewItem}
+                            placeholder={textExamples.textItemTitle}
+                            submitLabel={textExamples.textSaveCurrentEditorContent}
+                            cancelLabel={textExamples.textCancel}
+                            onSubmit={(title) => {
+                                addItem(category.id, title, markdown);
+                                closeForm();
+                            }}
+                            onCancel={closeForm}
+                        />
                     )}
 
                     <List>
-                        {category.items.map((item: CustomExample) => (
-                            <SubListItem
-                                key={`example-${item.id}`}
-                                onClick={() => handleSelect(item)}
-                            >
-                                <span>{item.title}</span>
-                                {isEdit && (<DeleteButton
-                                    onClick={() => handleDeleteItem(category.id, item.id)}>×</DeleteButton>)}
-                            </SubListItem>
+                        {category.items.map((item) => (
+                            <ExampleItem key={item.id}>
+                                <ExampleButton type="button" onClick={() => onSelect(item)}>
+                                    {item.title}
+                                </ExampleButton>
+                                {isEditing && (
+                                    <DeleteButton
+                                        type="button"
+                                        aria-label={`${textExamples.textDelete}: ${item.title}`}
+                                        onClick={() => deleteItem(category.id, item.id)}
+                                    >
+                                        ×
+                                    </DeleteButton>
+                                )}
+                            </ExampleItem>
                         ))}
                     </List>
                 </div>
             ))}
+
             <FormContainer>
                 <InputField
                     type="text"
-                    placeholder={langData?.textExamples.textCategoryName}
+                    placeholder={textExamples.textCategoryName}
+                    aria-label={textExamples.textCategoryName}
                     value={searchCategory}
-                    onChange={(e) => {
-                        setSearchCategory(e.target.value);
+                    onChange={(event) => {
+                        setSearchCategory(event.target.value);
                         setErrorMessage('');
                     }}
                 />
-                <Button onClick={handleRandom}>{langData?.textExamples.textRandom}</Button>
+                <Button type="button" onClick={handleRandom}>{textExamples.textRandom}</Button>
             </FormContainer>
-            {errorMessage && <ErrorMessage>{errorMessage}</ErrorMessage>}
+            {errorMessage && <ErrorMessage role="alert">{errorMessage}</ErrorMessage>}
         </ExampleListContainer>
     );
-};
-
-export default ExampleListCustom;
+}

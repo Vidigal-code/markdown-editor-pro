@@ -1,0 +1,27 @@
+{
+    "id": "forest-light",
+    "name": "Forest Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F4F9F3",
+        "primary": "#2A6E3A",
+        "secondary": "#E2EFE1",
+        "text": "#1B2E20",
+        "textSecondary": "#4D6652",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#C9DEC9",
+        "error": "#B3261E",
+        "success": "#2A6E3A"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(244, 249, 243, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(244, 249, 243, 0.92)"
+        }
+    }
+}

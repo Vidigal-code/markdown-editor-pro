@@ -1,0 +1,27 @@
+{
+    "id": "arctic-light",
+    "name": "Arctic Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F7FBFD",
+        "primary": "#1B6C8C",
+        "secondary": "#E5F1F7",
+        "text": "#1A2B36",
+        "textSecondary": "#516772",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#C8DEE9",
+        "error": "#B4233A",
+        "success": "#24704A"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(247, 251, 253, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(247, 251, 253, 0.92)"
+        }
+    }
+}

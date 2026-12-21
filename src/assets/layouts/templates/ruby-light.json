@@ -1,0 +1,27 @@
+{
+    "id": "ruby-light",
+    "name": "Ruby Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FFF6F7",
+        "primary": "#B3132F",
+        "secondary": "#FCE3E7",
+        "text": "#350E17",
+        "textSecondary": "#7A4C55",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#F2C6CE",
+        "error": "#A63A00",
+        "success": "#2B7346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(255, 246, 247, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(255, 246, 247, 0.92)"
+        }
+    }
+}

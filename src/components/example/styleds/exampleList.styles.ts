@@ -1,7 +1,6 @@
 import styled from 'styled-components';
-import {ThemeProps} from "../../../type/Interface.ts";
 
-export const ExampleListContainer = styled.div<ThemeProps>`
+export const ExampleListContainer = styled.div`
     border-radius: 4px;
     padding: 15px;
     max-height: 400px;
@@ -9,7 +8,7 @@ export const ExampleListContainer = styled.div<ThemeProps>`
     background: ${(props) => props.theme.background};
     text-align: center;
     scrollbar-width: thin;
-    scrollbar-color: ${(props) => props.theme.scrollbarThumb} ${(props) => props.theme.scrollbarTrack}; /* para Firefox */
+    scrollbar-color: ${(props) => props.theme.scrollbarThumb} ${(props) => props.theme.scrollbarTrack};
 
     ::-webkit-scrollbar {
         width: 8px;
@@ -24,7 +23,7 @@ export const ExampleListContainer = styled.div<ThemeProps>`
     }
 `;
 
-export const CategoryTitle = styled.h3<ThemeProps>`
+export const CategoryTitle = styled.h3`
     color: ${(props) => props.theme.text};
     margin: 15px 0 8px 0;
     padding-bottom: 5px;
@@ -38,27 +37,26 @@ export const List = styled.ul`
     margin: 0 0 20px 0;
 `;
 
-export const ListItem = styled.li<ThemeProps>`
-    padding: 8px 12px;
+export const ExampleItem = styled.li`
+    display: flex;
+    align-items: center;
     margin: 4px 0;
-    cursor: pointer;
     border-radius: 4px;
     transition: all 0.2s ease;
-    color: ${(props) => props.theme.text};
 
     &:hover {
-        background-color: ${(props) => props.theme.secondary};
-        transform: translateX(5px);
-    }
-`;
-
-export const SubListItem = styled(ListItem)`
-    padding-left: 20px;
-    font-size: 0.9em;
-
-    &:hover {
+        background-color: ${({theme}) => theme.secondary};
         transform: translateX(3px);
     }
 `;
 
-
+export const ExampleButton = styled.button`
+    flex: 1;
+    padding: 8px 12px 8px 20px;
+    border: none;
+    background: transparent;
+    color: ${({theme}) => theme.text};
+    font: inherit;
+    font-size: 0.9em;
+    cursor: pointer;
+`;

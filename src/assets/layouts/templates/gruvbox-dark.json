@@ -1,0 +1,27 @@
+{
+    "id": "gruvbox-dark",
+    "name": "Gruvbox Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#282828",
+        "primary": "#FABD2F",
+        "secondary": "#3C3836",
+        "text": "#EBDBB2",
+        "textSecondary": "#BDAE93",
+        "cardBackground": "#32302F",
+        "cardBorder": "#504945",
+        "error": "#FB6A58",
+        "success": "#B8BB26"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(40, 40, 40, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(40, 40, 40, 0.92)"
+        }
+    }
+}

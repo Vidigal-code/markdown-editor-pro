@@ -1,0 +1,27 @@
+{
+    "id": "one-light",
+    "name": "One Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FAFAFA",
+        "primary": "#3562D8",
+        "secondary": "#EAEAEB",
+        "text": "#383A42",
+        "textSecondary": "#62646D",
+        "cardBackground": "#F0F0F1",
+        "cardBorder": "#DBDBDC",
+        "error": "#CA1243",
+        "success": "#3C7A3B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(250, 250, 250, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(250, 250, 250, 0.92)"
+        }
+    }
+}

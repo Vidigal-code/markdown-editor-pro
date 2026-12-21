@@ -1,0 +1,27 @@
+{
+    "id": "arctic-dark",
+    "name": "Arctic Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#101820",
+        "primary": "#9BD8F0",
+        "secondary": "#1C2935",
+        "text": "#EAF4FA",
+        "textSecondary": "#A2B5C3",
+        "cardBackground": "#16212B",
+        "cardBorder": "#334656",
+        "error": "#F58A94",
+        "success": "#93DDB4"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(16, 24, 32, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(16, 24, 32, 0.92)"
+        }
+    }
+}

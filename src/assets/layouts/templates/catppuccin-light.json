@@ -1,0 +1,27 @@
+{
+    "id": "catppuccin-light",
+    "name": "Catppuccin Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#EFF1F5",
+        "primary": "#8839EF",
+        "secondary": "#E0E3EA",
+        "text": "#4C4F69",
+        "textSecondary": "#5C5F77",
+        "cardBackground": "#E6E9EF",
+        "cardBorder": "#CCD0DA",
+        "error": "#C20C34",
+        "success": "#2F7D1F"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(239, 241, 245, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(239, 241, 245, 0.92)"
+        }
+    }
+}

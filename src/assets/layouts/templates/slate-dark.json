@@ -1,0 +1,27 @@
+{
+    "id": "slate-dark",
+    "name": "Slate Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#0F172A",
+        "primary": "#94A3B8",
+        "secondary": "#1E293B",
+        "text": "#F1F5F9",
+        "textSecondary": "#A3B1C6",
+        "cardBackground": "#162032",
+        "cardBorder": "#334155",
+        "error": "#F87171",
+        "success": "#4ADE80"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(15, 23, 42, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(15, 23, 42, 0.92)"
+        }
+    }
+}

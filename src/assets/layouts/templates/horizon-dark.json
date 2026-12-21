@@ -1,0 +1,27 @@
+{
+    "id": "horizon-dark",
+    "name": "Horizon Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1C1E26",
+        "primary": "#F09383",
+        "secondary": "#2E303E",
+        "text": "#E6E1E3",
+        "textSecondary": "#A9A7B0",
+        "cardBackground": "#232530",
+        "cardBorder": "#3F4252",
+        "error": "#F2708F",
+        "success": "#29D398"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(28, 30, 38, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(28, 30, 38, 0.92)"
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "id": "synthwave-light",
+    "name": "Synthwave Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FFF5FC",
+        "primary": "#B5177E",
+        "secondary": "#F8E3F3",
+        "text": "#34204A",
+        "textSecondary": "#6E5785",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#EBCBE3",
+        "error": "#C4203A",
+        "success": "#16754A"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(255, 245, 252, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(255, 245, 252, 0.92)"
+        }
+    }
+}

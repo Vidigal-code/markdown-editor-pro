@@ -1,0 +1,27 @@
+{
+    "id": "gruvbox-light",
+    "name": "Gruvbox Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FBF1C7",
+        "primary": "#8F4A00",
+        "secondary": "#EBDBB2",
+        "text": "#3C3836",
+        "textSecondary": "#665C54",
+        "cardBackground": "#F2E5BC",
+        "cardBorder": "#D5C4A1",
+        "error": "#9D0006",
+        "success": "#6B6700"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(251, 241, 199, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(251, 241, 199, 0.92)"
+        }
+    }
+}

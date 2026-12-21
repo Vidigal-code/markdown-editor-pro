@@ -1,0 +1,27 @@
+{
+    "id": "ayu-light",
+    "name": "Ayu Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FCFCFC",
+        "primary": "#9A5600",
+        "secondary": "#F0F1F2",
+        "text": "#3F444A",
+        "textSecondary": "#646A72",
+        "cardBackground": "#F3F4F5",
+        "cardBorder": "#DCDFE3",
+        "error": "#C93A3A",
+        "success": "#527A00"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(252, 252, 252, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(252, 252, 252, 0.92)"
+        }
+    }
+}

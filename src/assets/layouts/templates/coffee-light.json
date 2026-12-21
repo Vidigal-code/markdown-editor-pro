@@ -1,0 +1,27 @@
+{
+    "id": "coffee-light",
+    "name": "Coffee Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FAF5EF",
+        "primary": "#85501F",
+        "secondary": "#EFE3D5",
+        "text": "#33241B",
+        "textSecondary": "#6E5847",
+        "cardBackground": "#FFFDFA",
+        "cardBorder": "#DECCB8",
+        "error": "#B02A1E",
+        "success": "#55691F"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(250, 245, 239, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(250, 245, 239, 0.92)"
+        }
+    }
+}
