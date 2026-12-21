@@ -1,0 +1,27 @@
+{
+    "id": "one-dark",
+    "name": "One Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#282C34",
+        "primary": "#61AFEF",
+        "secondary": "#2F343F",
+        "text": "#D7DAE0",
+        "textSecondary": "#A6ADBA",
+        "cardBackground": "#21252B",
+        "cardBorder": "#3E4451",
+        "error": "#F0808A",
+        "success": "#98C379"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(40, 44, 52, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(40, 44, 52, 0.92)"
+        }
+    }
+}

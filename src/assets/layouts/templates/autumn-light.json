@@ -1,0 +1,27 @@
+{
+    "id": "autumn-light",
+    "name": "Autumn Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FCF9F8",
+        "primary": "#AA4C0E",
+        "secondary": "#F2E8E3",
+        "text": "#301F18",
+        "textSecondary": "#715A51",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#E1CEC6",
+        "error": "#CB1030",
+        "success": "#267346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(252, 249, 248, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(252, 249, 248, 0.92)"
+        }
+    }
+}

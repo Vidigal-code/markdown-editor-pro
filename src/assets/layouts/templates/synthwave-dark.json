@@ -1,0 +1,27 @@
+{
+    "id": "synthwave-dark",
+    "name": "Synthwave Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#241B2F",
+        "primary": "#FF7EDB",
+        "secondary": "#34294F",
+        "text": "#F5EFFF",
+        "textSecondary": "#B6A6D6",
+        "cardBackground": "#1E1628",
+        "cardBorder": "#4B3A6B",
+        "error": "#FE6B72",
+        "success": "#72F1B8"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(36, 27, 47, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(36, 27, 47, 0.92)"
+        }
+    }
+}

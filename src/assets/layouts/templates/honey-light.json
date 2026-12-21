@@ -1,0 +1,27 @@
+{
+    "id": "honey-light",
+    "name": "Honey Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FDFBF7",
+        "primary": "#896206",
+        "secondary": "#F3EDE2",
+        "text": "#312716",
+        "textSecondary": "#74664E",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#E3D8C4",
+        "error": "#D01131",
+        "success": "#287748"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(253, 251, 247, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(253, 251, 247, 0.92)"
+        }
+    }
+}

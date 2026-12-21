@@ -1,0 +1,27 @@
+{
+    "id": "kanagawa-dark",
+    "name": "Kanagawa Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1F1F28",
+        "primary": "#7E9CD8",
+        "secondary": "#2A2A37",
+        "text": "#DCD7BA",
+        "textSecondary": "#A9A58F",
+        "cardBackground": "#181820",
+        "cardBorder": "#3F3F55",
+        "error": "#FF6F6F",
+        "success": "#98BB6C"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(31, 31, 40, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(31, 31, 40, 0.92)"
+        }
+    }
+}

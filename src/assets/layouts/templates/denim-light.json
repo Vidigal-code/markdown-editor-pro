@@ -1,0 +1,27 @@
+{
+    "id": "denim-light",
+    "name": "Denim Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F7FAFD",
+        "primary": "#9C540D",
+        "secondary": "#E2E9F3",
+        "text": "#162231",
+        "textSecondary": "#4E5E74",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#C4D2E3",
+        "error": "#CB1030",
+        "success": "#267346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(247, 250, 253, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(247, 250, 253, 0.92)"
+        }
+    }
+}

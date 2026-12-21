@@ -1,0 +1,27 @@
+{
+    "id": "mint-light",
+    "name": "Mint Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F3FFFC",
+        "primary": "#0B7468",
+        "secondary": "#D9F7F0",
+        "text": "#0F302C",
+        "textSecondary": "#466B66",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#B8E8DF",
+        "error": "#BE123C",
+        "success": "#15703A"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(243, 255, 252, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(243, 255, 252, 0.92)"
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "id": "tokyo-night-light",
+    "name": "Tokyo Night Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#E6E7ED",
+        "primary": "#2959AA",
+        "secondary": "#D5D6DB",
+        "text": "#343B58",
+        "textSecondary": "#565A6E",
+        "cardBackground": "#DCDEE6",
+        "cardBorder": "#C1C4D0",
+        "error": "#8C4351",
+        "success": "#385F0D"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(230, 231, 237, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(230, 231, 237, 0.92)"
+        }
+    }
+}

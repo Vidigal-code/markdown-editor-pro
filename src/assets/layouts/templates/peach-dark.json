@@ -1,0 +1,27 @@
+{
+    "id": "peach-dark",
+    "name": "Peach Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1C1411",
+        "primary": "#F36B49",
+        "secondary": "#362621",
+        "text": "#EFE8E6",
+        "textSecondary": "#B9A7A2",
+        "cardBackground": "#261B17",
+        "cardBorder": "#543D36",
+        "error": "#F2637B",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(28, 20, 17, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(28, 20, 17, 0.92)"
+        }
+    }
+}

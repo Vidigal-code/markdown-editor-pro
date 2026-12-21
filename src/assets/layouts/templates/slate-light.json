@@ -1,0 +1,27 @@
+{
+    "id": "slate-light",
+    "name": "Slate Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F8FAFC",
+        "primary": "#475569",
+        "secondary": "#E8EDF3",
+        "text": "#0F172A",
+        "textSecondary": "#55637A",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#CBD5E1",
+        "error": "#B91C1C",
+        "success": "#15703A"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(248, 250, 252, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(248, 250, 252, 0.92)"
+        }
+    }
+}

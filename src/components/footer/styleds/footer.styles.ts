@@ -8,13 +8,10 @@ export const FooterContainer = styled.footer`
     justify-content: center;
     align-items: center;
     padding: 15px 20px;
-    background: ${({theme}) => theme.backgroundfooter};
+    background: ${({theme}) => theme.footerBackground};
     color: ${({theme}) => theme.text};
     font-family: Arial, sans-serif;
     z-index: 1000;
-    //box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.3);
-    //border-top-left-radius: 10px;
-    //border-top-right-radius: 10px;
 
     @media (max-width: 768px) {
         padding: 10px;
@@ -48,7 +45,7 @@ export const FooterText = styled.span`
 `;
 
 export const FooterLink = styled.a`
-    color: ${({theme}) => theme.linka};
+    color: ${({theme}) => theme.link};
     text-decoration: none;
     cursor: pointer;
     transition: all 0.3s ease;
@@ -72,5 +69,3 @@ export const FooterRight = styled.div`
     justify-content: flex-end;
     flex: 1;
 `;
-
-

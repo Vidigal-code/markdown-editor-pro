@@ -1,0 +1,27 @@
+{
+    "id": "graphite-dark",
+    "name": "Graphite Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#161718",
+        "primary": "#5ACBE2",
+        "secondary": "#292B2E",
+        "text": "#E9EBEC",
+        "textSecondary": "#AAADB0",
+        "cardBackground": "#1D1F20",
+        "cardBorder": "#414549",
+        "error": "#F2637B",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(22, 23, 24, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(22, 23, 24, 0.92)"
+        }
+    }
+}

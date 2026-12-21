@@ -61,50 +61,6 @@ export const EditorPreviewContainer = styled.div<{ $isFocusMode?: boolean }>`
     }
 `;
 
-export const EditorModeBar = styled.div`
-    display: flex;
-    width: 100%;
-    margin-bottom: 12px;
-    justify-content: center;
-
-    @media (min-width: 1025px) {
-        justify-content: flex-start;
-    }
-`;
-
-export const EditorModeButtons = styled.div`
-    display: flex;
-    gap: 12px;
-
-    @media (max-width: 1024px) {
-        width: 100%;
-        max-width: 720px;
-        justify-content: center;
-    }
-
-    @media (max-width: 768px) {
-        width: 100%;
-        gap: 10px;
-    }
-`;
-
-export const EditorModeButton = styled.button<{$active: boolean}>`
-    border: 1px solid ${props => props.theme.border};
-    border-radius: 8px;
-    padding: 10px 16px;
-    min-width: 130px;
-    cursor: pointer;
-    font-size: 14px;
-    font-weight: 600;
-    background: ${props => (props.$active ? props.theme.primary : props.theme.secondary)};
-    color: ${props => (props.$active ? '#ffffff' : props.theme.text)};
-
-    @media (max-width: 768px) {
-        flex: 1 1 0;
-        min-width: 0;
-    }
-`;
-
 const mediaQueries = {
     phone: "(max-width: 640px)",
     tablet: "(max-width: 1024px)",
@@ -235,7 +191,7 @@ export const Input = styled.input`
     &:focus {
         border-color: ${({theme}) => theme.primary};
         outline: none;
-        box-shadow: 0 0 0 2px rgb(99, 168, 241);
+        box-shadow: 0 0 0 2px ${({theme}) => theme.primary};
     }
 `;
 
@@ -244,7 +200,7 @@ export const PrimaryButton = styled.button`
     background: ${({theme}) => theme.primary};
     border: none;
     border-radius: 6px;
-    color: white;
+    color: ${({theme}) => theme.onPrimary};
     font-weight: 600;
     cursor: pointer;
     transition: all 0.2s;
@@ -273,8 +229,8 @@ export const PrimaryButton = styled.button`
     }
 
 
-    &:hover {
-        background: #0238f7;
+    &:hover:not(:disabled) {
+        filter: brightness(1.1);
         transform: translateY(-1px);
     }
 
@@ -286,17 +242,17 @@ export const PrimaryButton = styled.button`
         opacity: 0.7;
         cursor: not-allowed;
         background: ${({theme}) => theme.secondary};
+        color: ${({theme}) => theme.text};
     }
-
 `;
 
 export const SecondaryButton = styled(PrimaryButton)`
     background: ${({theme}) => theme.secondary};
     color: ${({theme}) => theme.codeText};
 
-    &:hover {
-        color: black;
-        background: #cbd5e1;
+    &:hover:not(:disabled) {
+        color: ${({theme}) => theme.onPrimary};
+        background: ${({theme}) => theme.primary};
     }
 `;
 
@@ -357,4 +313,17 @@ export const SectionButtons = styled.div`
         padding: 8px;
         border-radius: 6px;
     }
+`;
+
+export const ErrorBanner = styled.div`
+    flex: 1 1 300px;
+    padding: 24px;
+    border-radius: 12px;
+    text-align: center;
+    background: ${({theme}) => theme.error};
+    color: ${({theme}) => theme.onError};
+`;
+
+export const HiddenFileInput = styled.input`
+    display: none;
 `;

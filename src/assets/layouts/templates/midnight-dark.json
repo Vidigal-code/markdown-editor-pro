@@ -1,0 +1,27 @@
+{
+    "id": "midnight-dark",
+    "name": "Midnight Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#05060F",
+        "primary": "#8B8FFF",
+        "secondary": "#11132A",
+        "text": "#E6E7FF",
+        "textSecondary": "#9A9CC8",
+        "cardBackground": "#0B0D1D",
+        "cardBorder": "#252850",
+        "error": "#FF7096",
+        "success": "#5EEAA8"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(5, 6, 15, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(5, 6, 15, 0.92)"
+        }
+    }
+}

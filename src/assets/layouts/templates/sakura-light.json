@@ -1,0 +1,27 @@
+{
+    "id": "sakura-light",
+    "name": "Sakura Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FFF7FA",
+        "primary": "#B02E63",
+        "secondary": "#FCE6EE",
+        "text": "#3A1F2B",
+        "textSecondary": "#7A5564",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#F3CBDA",
+        "error": "#BE1E37",
+        "success": "#2F7343"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(255, 247, 250, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(255, 247, 250, 0.92)"
+        }
+    }
+}

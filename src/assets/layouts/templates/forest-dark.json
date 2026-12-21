@@ -1,0 +1,27 @@
+{
+    "id": "forest-dark",
+    "name": "Forest Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#0E1A12",
+        "primary": "#6CC47E",
+        "secondary": "#1A2C20",
+        "text": "#E3EFE5",
+        "textSecondary": "#9DB5A3",
+        "cardBackground": "#14231A",
+        "cardBorder": "#2C4534",
+        "error": "#F28B82",
+        "success": "#6CC47E"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(14, 26, 18, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(14, 26, 18, 0.92)"
+        }
+    }
+}

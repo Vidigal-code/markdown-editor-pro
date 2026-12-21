@@ -1,0 +1,27 @@
+{
+    "id": "jade-dark",
+    "name": "Jade Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#0F1F1B",
+        "primary": "#62DAAE",
+        "secondary": "#1D3A32",
+        "text": "#E4F1ED",
+        "textSecondary": "#9DBEB5",
+        "cardBackground": "#142923",
+        "cardBorder": "#305A4F",
+        "error": "#F47B8F",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(15, 31, 27, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(15, 31, 27, 0.92)"
+        }
+    }
+}

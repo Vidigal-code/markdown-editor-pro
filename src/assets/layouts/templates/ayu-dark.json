@@ -1,0 +1,27 @@
+{
+    "id": "ayu-dark",
+    "name": "Ayu Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#0B0E14",
+        "primary": "#E6B450",
+        "secondary": "#1A1F29",
+        "text": "#D1CFC7",
+        "textSecondary": "#8F98A6",
+        "cardBackground": "#11151C",
+        "cardBorder": "#2A313D",
+        "error": "#F07178",
+        "success": "#AAD94C"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(11, 14, 20, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(11, 14, 20, 0.92)"
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "id": "amber-dark",
+    "name": "Amber Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#17110A",
+        "primary": "#FFB000",
+        "secondary": "#2B2010",
+        "text": "#FFE7B8",
+        "textSecondary": "#C9A96B",
+        "cardBackground": "#20180E",
+        "cardBorder": "#4D3A1A",
+        "error": "#FF7A5C",
+        "success": "#B5CC5A"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(23, 17, 10, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(23, 17, 10, 0.92)"
+        }
+    }
+}

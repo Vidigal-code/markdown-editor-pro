@@ -1,0 +1,27 @@
+{
+    "id": "everforest-dark",
+    "name": "Everforest Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#2D353B",
+        "primary": "#A7C080",
+        "secondary": "#3D484D",
+        "text": "#D3C6AA",
+        "textSecondary": "#B4BDB0",
+        "cardBackground": "#343F44",
+        "cardBorder": "#4F585E",
+        "error": "#F08A8B",
+        "success": "#A7C080"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(45, 53, 59, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(45, 53, 59, 0.92)"
+        }
+    }
+}

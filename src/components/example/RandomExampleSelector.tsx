@@ -1,61 +1,49 @@
-import React, {useState} from 'react';
-import {Example, RandomExampleSelectorProps, TranslationData} from "../../type/Interface.ts";
-import DOMPurify from "dompurify";
-import translations from "../../assets/lang/index.ts";
-import {Button, Input, InputGroup, Message, SelectorContainer, SelectedExample, Title} from "./styleds/randomExampleSelector.styles.ts";
+import {useState} from 'react';
+import translations from '../../assets/lang/index.ts';
+import type {ExampleListProps} from '../../type/Interface.ts';
+import {pickRandom} from '../../utils/random.ts';
+import {
+    Button,
+    Input,
+    InputGroup,
+    Message,
+    SelectedExample,
+    SelectorContainer,
+    Title
+} from './styleds/randomExampleSelector.styles.ts';
 
-const RandomExampleSelector: React.FC<RandomExampleSelectorProps> = ({examples, onSelect, language}) => {
+interface SelectionResult {
+    message: string;
+    isError: boolean;
+    selected?: { id: number; title: string; category: string };
+}
 
+export default function RandomExampleSelector({examples, onSelect, language}: Readonly<ExampleListProps>) {
     const [categoryInput, setCategoryInput] = useState('');
-    const [message, setMessage] = useState('');
-    const [isError, setIsError] = useState(false);
-    const [selectedExample, setSelectedExample] = useState<Example | null>(null);
+    const [result, setResult] = useState<SelectionResult | null>(null);
+    const {textExamples} = translations[language];
 
-    const langData = translations[language] as TranslationData;
+    const handleRandomSelect = (): void => {
+        const searchTerm = categoryInput.trim().toLowerCase();
+        const category = pickRandom(examples.filter((entry) => entry.category.toLowerCase().includes(searchTerm)));
 
-    const handleRandomSelect = () => {
-        if (!examples || !Array.isArray(examples)) {
-            setMessage(langData?.textExamples.textNoexamplesAvailable);
-            setIsError(true);
+        if (!category) {
+            setResult({message: `${textExamples.textCategoryNotFound}: ${searchTerm}`, isError: true});
             return;
         }
 
-        const sanitizedInput = DOMPurify.sanitize(categoryInput.trim().toLowerCase());
-
-        const matchingCategories = examples.filter((category) =>
-            category.category.toLowerCase().includes(sanitizedInput)
-        );
-
-        if (matchingCategories.length === 0) {
-            setMessage(`${langData?.textExamples.textCategoryNotFound}: ${String(sanitizedInput)}`);
-            setIsError(true);
-            setSelectedExample(null);
+        const example = pickRandom(category.items);
+        if (!example) {
+            setResult({message: `${textExamples.textNoexamplesInCategory}: ${category.category}`, isError: true});
             return;
         }
 
-        const randomCategoryIndex = Math.floor(Math.random() * matchingCategories.length);
-        const selectedCategory = matchingCategories[randomCategoryIndex];
-
-        if (!selectedCategory.items || selectedCategory.items.length === 0) {
-            setMessage(`${langData?.textExamples.textNoexamplesInCategory}: ${selectedCategory.category}`);
-            setIsError(true);
-            setSelectedExample(null);
-            return;
-        }
-
-        const randomExampleIndex = Math.floor(Math.random() * selectedCategory.items.length);
-        const randomExample = selectedCategory.items[randomExampleIndex];
-
-        const sanitizedExampleToLoad = {
-            ...randomExample,
-            "example-file": DOMPurify.sanitize(randomExample["example-file"] || randomExample["example-text"]),
-        };
-
-        setSelectedExample(sanitizedExampleToLoad);
-        onSelect(sanitizedExampleToLoad);
-
-        setMessage(`${langData?.textExamples.textRandomExampleSelectedFrom} ${selectedCategory.category}`);
-        setIsError(false);
+        onSelect(example);
+        setResult({
+            message: `${textExamples.textRandomExampleSelectedFrom} ${category.category}`,
+            isError: false,
+            selected: {id: example.id, title: example.title, category: category.category}
+        });
     };
 
     return (
@@ -63,36 +51,25 @@ const RandomExampleSelector: React.FC<RandomExampleSelectorProps> = ({examples, 
             <InputGroup>
                 <Input
                     type="text"
-                    placeholder={langData?.textExamples.textCategoryName}
+                    placeholder={textExamples.textCategoryName}
+                    aria-label={textExamples.textCategoryName}
                     value={categoryInput}
-                    onChange={(e) => setCategoryInput(e.target.value)}
+                    onChange={(event) => setCategoryInput(event.target.value)}
                 />
             </InputGroup>
-            <Button
-                onClick={handleRandomSelect}
-                disabled={!examples || examples.length === 0}
-            >
-                {langData?.textExamples.textRandom}
+            <Button type="button" onClick={handleRandomSelect} disabled={examples.length === 0}>
+                {textExamples.textRandom}
             </Button>
 
-            {message && (
-                <Message isError={isError}>
-                    {message}
-                </Message>
-            )}
+            {result && <Message role="status" $isError={result.isError}>{result.message}</Message>}
 
-
-            {selectedExample && (
+            {result?.selected && (
                 <SelectedExample>
-                    <Title>{langData?.textExamples.textSelected} : {selectedExample.title}</Title>
-                    <div>{langData?.textExamples.textCategory} : {examples.find(cat =>
-                        cat.items.some(item => item.id === selectedExample.id)
-                    )?.category}</div>
-                    <div>ID: {selectedExample.id}</div>
+                    <Title>{textExamples.textSelected} : {result.selected.title}</Title>
+                    <div>{textExamples.textCategory} : {result.selected.category}</div>
+                    <div>ID: {result.selected.id}</div>
                 </SelectedExample>
             )}
         </SelectorContainer>
     );
-};
-
-export default RandomExampleSelector;
+}

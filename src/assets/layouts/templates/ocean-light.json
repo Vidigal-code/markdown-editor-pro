@@ -1,0 +1,27 @@
+{
+    "id": "ocean-light",
+    "name": "Ocean Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F0F9FF",
+        "primary": "#0369A1",
+        "secondary": "#DDF1FC",
+        "text": "#0C2A3D",
+        "textSecondary": "#45667A",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#BFE1F3",
+        "error": "#BE123C",
+        "success": "#047857"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(240, 249, 255, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(240, 249, 255, 0.92)"
+        }
+    }
+}

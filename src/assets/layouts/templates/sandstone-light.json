@@ -1,0 +1,27 @@
+{
+    "id": "sandstone-light",
+    "name": "Sandstone Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FCFAF8",
+        "primary": "#1D7272",
+        "secondary": "#F0EBE5",
+        "text": "#2C241B",
+        "textSecondary": "#6D6255",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#DDD4CA",
+        "error": "#D01131",
+        "success": "#287748"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(252, 250, 248, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(252, 250, 248, 0.92)"
+        }
+    }
+}

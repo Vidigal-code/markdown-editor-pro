@@ -1,22 +1,23 @@
 
 export type View = 'editor' | 'preview' | 'both';
 
-export const editorView: View = 'editor';
-export const previewView: View = 'preview';
-export const bothView: View = 'both';
-
-export type Language = 'en' | 'pt' | 'es'; // add lang here
+export type Language = 'en' | 'pt' | 'es';
 
 export interface TranslationData {
+    menu: Record<Language, string>;
     textMessageExampleList: string;
     textMessageCustomExampleList: string;
     textErrorGitHubUserRequired: string;
     textErrorReadmeNotFound: string;
+    textErrorExport: string;
+    textErrorLoadFile: string;
     textSelectMarkdownFile: string;
     textAdvancedOptions: string;
     textNormalOptions: string;
     textOptions: string;
     textFocusMode: string;
+    textLightMode: string;
+    textDarkMode: string;
     textShowTools: string;
     textAreaPlaceholderEditor: string;
     textBack: string;
@@ -44,6 +45,7 @@ export interface TranslationData {
 
 export interface TextExamples {
     textEdit: string;
+    textDelete: string;
     textSaveEdit: string;
     textSelected: string;
     textCategory: string;
@@ -52,7 +54,7 @@ export interface TextExamples {
     textRandom: string;
     textCategoryName: string;
     textRandomExampleSelectedFrom: string;
-    textNoexamplesInCategory : string;
+    textNoexamplesInCategory: string;
     textNoexamplesAvailable: string;
     textCategoryNotFound: string;
     textAddNewCategory: string;
@@ -65,12 +67,11 @@ export interface TextExamples {
     textClean: string;
 }
 
-
 export interface Example {
     id: number;
     title: string;
-    "example-text": string;
-    "example-file": string;
+    exampleText: string;
+    exampleFile: string;
 }
 
 export interface ExampleCategory {
@@ -85,69 +86,12 @@ export interface ExampleListProps {
     onSelect: (example: Example) => void;
 }
 
-export interface PreviewProps {
+export interface ExampleListCustomProps extends ExampleListProps {
     markdown: string;
-    isDarkMode?: boolean;
-    containerId?: string;
 }
 
 export interface EditorProps {
     language: Language;
     markdown: string;
     onChange: (value: string) => void;
-    isDarkMode?: boolean;
-}
-
-export interface NavbarProps {
-    language: Language;
-    onChangeLanguage: (lang: Language) => void;
-    selectedLayoutId: string;
-    onChangeLayout: (layoutId: string) => void;
-    layoutOptions: Array<{
-        id: string;
-        name: string;
-    }>;
-    hideThemeSelector: boolean;
-    isDarkMode: boolean;
-    onToggleisDarkMode: () => void;
-    isFocusMode: boolean;
-    onToggleFocusMode: () => void;
-}
-
-export interface ExampleListCustomProps extends ExampleListProps {
-    markdown: string;
-    language: Language;
-}
-
-export interface ThemeProps {
-    theme: {
-        border: string;
-        secondary: string;
-        text: string;
-        background: string;
-        primary: string;
-    };
-}
-
-export interface CustomExample extends Example {
-    id: number;
-    title: string;
-    "example-text": string;
-    "example-file": string;
-}
-
-export interface Category {
-    id: number;
-    category: string;
-    items: CustomExample[];
-}
-
-export interface RandomExampleSelectorProps {
-    language: Language;
-    examples: Array<{
-        id: number;
-        category: string;
-        items: Example[];
-    }>;
-    onSelect: (example: Example) => void;
 }

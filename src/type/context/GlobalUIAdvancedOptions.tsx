@@ -1,41 +1,40 @@
 /* eslint-disable react-refresh/only-export-components */
-import React, { createContext, useContext, useEffect, useState } from 'react';
+import React, {createContext, useContext, useEffect, useMemo, useState} from 'react';
+import {storageKeys} from '../../config/storageKeys.ts';
+import {parseBoolean, readStoredJson, writeStoredJson} from '../../utils/storage.ts';
 
-interface GlobalUIContextType {
-    isGlobalUiAdvancedOptions: boolean;
-    setGlobalUiAdvancedOptions: (value: boolean) => void;
+interface AdvancedOptionsContextType {
+    isAdvancedOptions: boolean;
+    toggleAdvancedOptions: () => void;
 }
 
-const GlobalUIAdvancedOptions = createContext<GlobalUIContextType | undefined>(undefined);
+const AdvancedOptionsContext = createContext<AdvancedOptionsContextType | undefined>(undefined);
 
-const STORAGE_KEY = 'isGlobalUiAdvancedOptions';
-
-export const GlobalUIProviderAdvancedOptions: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-    const [isGlobalUiAdvancedOptions, setIsGlobalUiAdvancedOptions] = useState<boolean>(() => {
-        const storedValue = localStorage.getItem(STORAGE_KEY);
-        return storedValue !== null ? JSON.parse(storedValue) : false;
-    });
+export const GlobalUIProviderAdvancedOptions: React.FC<{ children: React.ReactNode }> = ({children}) => {
+    const [isAdvancedOptions, setIsAdvancedOptions] = useState<boolean>(() =>
+        readStoredJson(storageKeys.isAdvancedOptions, parseBoolean, false)
+    );
 
     useEffect(() => {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(isGlobalUiAdvancedOptions));
-    }, [isGlobalUiAdvancedOptions]);
+        writeStoredJson(storageKeys.isAdvancedOptions, isAdvancedOptions);
+    }, [isAdvancedOptions]);
+
+    const contextValue = useMemo(() => ({
+        isAdvancedOptions,
+        toggleAdvancedOptions: () => setIsAdvancedOptions((previous) => !previous),
+    }), [isAdvancedOptions]);
 
     return (
-        <GlobalUIAdvancedOptions.Provider
-            value={{
-                isGlobalUiAdvancedOptions,
-                setGlobalUiAdvancedOptions: setIsGlobalUiAdvancedOptions
-            }}
-        >
+        <AdvancedOptionsContext.Provider value={contextValue}>
             {children}
-        </GlobalUIAdvancedOptions.Provider>
+        </AdvancedOptionsContext.Provider>
     );
 };
 
-export const useGlobalAdvancedOptions = (): GlobalUIContextType => {
-    const context = useContext(GlobalUIAdvancedOptions);
+export const useGlobalAdvancedOptions = (): AdvancedOptionsContextType => {
+    const context = useContext(AdvancedOptionsContext);
     if (!context) {
-        throw new Error('useGlobalUI must be used within a GlobalUIProvider');
+        throw new Error('useGlobalAdvancedOptions must be used within a GlobalUIProviderAdvancedOptions');
     }
     return context;
 };

@@ -1,0 +1,27 @@
+{
+    "id": "sandstone-dark",
+    "name": "Sandstone Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1C1712",
+        "primary": "#64D8D8",
+        "secondary": "#342C23",
+        "text": "#EFEBE7",
+        "textSecondary": "#B7AEA4",
+        "cardBackground": "#251F18",
+        "cardBorder": "#514638",
+        "error": "#F3687F",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(28, 23, 18, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(28, 23, 18, 0.92)"
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "id": "autumn-dark",
+    "name": "Autumn Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1D1411",
+        "primary": "#F08E4C",
+        "secondary": "#37261F",
+        "text": "#F0E8E5",
+        "textSecondary": "#BBA8A0",
+        "cardBackground": "#271B16",
+        "cardBorder": "#563E33",
+        "error": "#F2637B",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(29, 20, 17, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(29, 20, 17, 0.92)"
+        }
+    }
+}

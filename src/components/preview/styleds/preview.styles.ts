@@ -1,4 +1,5 @@
 import styled from 'styled-components';
+import {getMarkdownCss, PREVIEW_CONTENT_CLASS} from '../../../utils/markdownCss.ts';
 
 export const PreviewContainer = styled.div`
     flex: 1;
@@ -99,12 +100,12 @@ export const PreviewContainer = styled.div`
         transition: all 0.2s ease;
 
         &:hover {
-            color: ${props => props.theme.linka};
+            color: ${props => props.theme.link};
         }
     }
 
     pre {
-        background-color: ${props => props.theme.prebackground};
+        background-color: ${props => props.theme.codeBackground};
         padding: 16px;
         overflow: auto;
         font-size: 14px;
@@ -113,7 +114,7 @@ export const PreviewContainer = styled.div`
         color: ${props => props.theme.codeText};
         margin: 24px 0;
         white-space: pre-wrap;
-        word-wrap: break-word;
+        overflow-wrap: break-word;
     }
 
     code {
@@ -192,6 +193,10 @@ export const PreviewContainer = styled.div`
             font-size: 13px;
         }
     }
+
+    ${getMarkdownCss('&')}
+
+    .${PREVIEW_CONTENT_CLASS} :is(th, td) {
+        border-color: ${({theme}) => theme.border};
+    }
 `;
-
-

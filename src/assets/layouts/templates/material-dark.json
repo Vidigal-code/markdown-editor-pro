@@ -1,0 +1,27 @@
+{
+    "id": "material-dark",
+    "name": "Material Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#263238",
+        "primary": "#80CBC4",
+        "secondary": "#314549",
+        "text": "#EEFFFF",
+        "textSecondary": "#B0BEC5",
+        "cardBackground": "#1E272C",
+        "cardBorder": "#455A64",
+        "error": "#FF8A80",
+        "success": "#C3E88D"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(38, 50, 56, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(38, 50, 56, 0.92)"
+        }
+    }
+}

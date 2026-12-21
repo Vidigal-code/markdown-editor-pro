@@ -8,11 +8,15 @@
   "textMessageCustomExampleList": "Lista de exemplos personalizados",
   "textErrorGitHubUserRequired": "O nome de usuário do GitHub é obrigatório.",
   "textErrorReadmeNotFound": "README não encontrado ou repositório não existe.",
+  "textErrorLoadFile": "Não foi possível carregar o arquivo.",
+  "textErrorExport": "Não foi possível exportar o documento. Verifique se os pop-ups estão bloqueados.",
   "textSelectMarkdownFile": "Por favor, selecione um arquivo Markdown (.md).",
   "textAdvancedOptions": "Opções avançadas",
   "textNormalOptions": "Opções normais",
   "textOptions": "Opções",
   "textFocusMode": "Modo foco",
+  "textLightMode": "Modo claro",
+  "textDarkMode": "Modo escuro",
   "textShowTools": "Mostrar ferramentas",
   "textBack": "Voltar",
   "textAreaPlaceholderEditor": "Escreva seu markdown aqui",
@@ -38,6 +42,7 @@
   "textEditor": "Editor",
   "textExamples": {
     "textEdit": "Editar",
+    "textDelete": "Excluir",
     "textSaveEdit": "Salvar Edição",
     "textSelected": "Selecionado",
     "textCategory": "Categoria",
@@ -66,8 +71,8 @@
         {
           "id": 0,
           "title": "Exemplo de Markdown Básico",
-          "example-text": "# Markdown Básico\n\nEste é um exemplo básico de sintaxe Markdown:\n\n- **Texto em negrito**\n- *Texto em itálico*\n- [Link](https://example.com)\n\n## Subtítulo\n1. Primeiro item\n2. Segundo item\n\n```python\n# Exemplo de código Python\nprint('Olá, Mundo!')\n```",
-          "example-file": ""
+          "exampleText": "# Markdown Básico\n\nEste é um exemplo básico de sintaxe Markdown:\n\n- **Texto em negrito**\n- *Texto em itálico*\n- [Link](https://example.com)\n\n## Subtítulo\n1. Primeiro item\n2. Segundo item\n\n```python\n# Exemplo de código Python\nprint('Olá, Mundo!')\n```",
+          "exampleFile": ""
         }
       ]
     },
@@ -78,8 +83,8 @@
         {
           "id": 0,
           "title": "Markdown GitHub Flavored",
-          "example-text": "# Markdown GitHub Flavored\n\n## Características\n- Tabelas\n- Listas de Tarefas\n\n| Característica | Descrição |\n|----------------|-----------|\n| Tabela         | Exibe dados em linhas e colunas |\n\n- [ ] Tarefa 1\n- [x] Tarefa 2 (concluída)",
-          "example-file": ""
+          "exampleText": "# Markdown GitHub Flavored\n\n## Características\n- Tabelas\n- Listas de Tarefas\n\n| Característica | Descrição |\n|----------------|-----------|\n| Tabela         | Exibe dados em linhas e colunas |\n\n- [ ] Tarefa 1\n- [x] Tarefa 2 (concluída)",
+          "exampleFile": ""
         }
       ]
     },
@@ -90,8 +95,8 @@
         {
           "id": 0,
           "title": "Modelo de Documento",
-          "example-text": "# Título do Projeto\n\n## Descrição\nForneça uma breve descrição do projeto.\n\n## Instalação\n1. Passo 1\n2. Passo 2\n\n## Uso\nInstruções sobre como usar o projeto.",
-          "example-file": ""
+          "exampleText": "# Título do Projeto\n\n## Descrição\nForneça uma breve descrição do projeto.\n\n## Instalação\n1. Passo 1\n2. Passo 2\n\n## Uso\nInstruções sobre como usar o projeto.",
+          "exampleFile": ""
         }
       ]
     },
@@ -102,8 +107,8 @@
         {
           "id": 0,
           "title": "Listas Ordenadas e Não Ordenadas",
-          "example-text": "## Não Ordenada\n- Item A\n- Item B\n\n## Ordenada\n1. Primeiro\n2. Segundo",
-          "example-file": ""
+          "exampleText": "## Não Ordenada\n- Item A\n- Item B\n\n## Ordenada\n1. Primeiro\n2. Segundo",
+          "exampleFile": ""
         }
       ]
     },
@@ -114,8 +119,8 @@
         {
           "id": 0,
           "title": "Exemplo em JavaScript",
-          "example-text": "```javascript\nfunction cumprimentar(nome) {\n  console.log(`Olá, ${nome}!`);\n}\ncumprimentar('Mundo');\n```",
-          "example-file": ""
+          "exampleText": "```javascript\nfunction cumprimentar(nome) {\n  console.log(`Olá, ${nome}!`);\n}\ncumprimentar('Mundo');\n```",
+          "exampleFile": ""
         }
       ]
     },
@@ -126,8 +131,8 @@
         {
           "id": 0,
           "title": "Exemplo em HTML",
-          "example-text": "```html\n<!DOCTYPE html>\n<html>\n<head><title>Página</title></head>\n<body><h1>Olá</h1></body>\n</html>\n```",
-          "example-file": ""
+          "exampleText": "```html\n<!DOCTYPE html>\n<html>\n<head><title>Página</title></head>\n<body><h1>Olá</h1></body>\n</html>\n```",
+          "exampleFile": ""
         }
       ]
     },
@@ -138,8 +143,8 @@
         {
           "id": 0,
           "title": "Exemplo de Citação",
-          "example-text": "> Esta é uma citação.\n> Ela se estende por várias linhas.\n\nUse-a para citações ou notas.",
-          "example-file": ""
+          "exampleText": "> Esta é uma citação.\n> Ela se estende por várias linhas.\n\nUse-a para citações ou notas.",
+          "exampleFile": ""
         }
       ]
     },
@@ -150,8 +155,8 @@
         {
           "id": 0,
           "title": "Exemplo de Imagem",
-          "example-text": "![Texto alternativo](https://via.placeholder.com/150)\n\nAcima está uma imagem de exemplo.",
-          "example-file": ""
+          "exampleText": "![Texto alternativo](https://via.placeholder.com/150)\n\nAcima está uma imagem de exemplo.",
+          "exampleFile": ""
         }
       ]
     },
@@ -162,8 +167,8 @@
         {
           "id": 0,
           "title": "Código Inline e Escape",
-          "example-text": "`código inline` e \\*asteriscos escapados\\* são mostrados aqui.",
-          "example-file": ""
+          "exampleText": "`código inline` e \\*asteriscos escapados\\* são mostrados aqui.",
+          "exampleFile": ""
         }
       ]
     },
@@ -174,8 +179,8 @@
         {
           "id": 0,
           "title": "Tabela em Markdown",
-          "example-text": "| Nome | Idade |\n|------|-------|\n| Ana  | 24    |\n| João | 30    |",
-          "example-file": ""
+          "exampleText": "| Nome | Idade |\n|------|-------|\n| Ana  | 24    |\n| João | 30    |",
+          "exampleFile": ""
         }
       ]
     },
@@ -186,8 +191,8 @@
         {
           "id": 0,
           "title": "Níveis de Cabeçalhos",
-          "example-text": "# H1\n## H2\n### H3\n#### H4\n##### H5\n###### H6",
-          "example-file": ""
+          "exampleText": "# H1\n## H2\n### H3\n#### H4\n##### H5\n###### H6",
+          "exampleFile": ""
         }
       ]
     },
@@ -198,8 +203,8 @@
         {
           "id": 0,
           "title": "Variações de Links",
-          "example-text": "[OpenAI](https://openai.com) ou <https://openai.com> funcionam igualmente.",
-          "example-file": ""
+          "exampleText": "[OpenAI](https://openai.com) ou <https://openai.com> funcionam igualmente.",
+          "exampleFile": ""
         }
       ]
     },
@@ -210,8 +215,8 @@
         {
           "id": 0,
           "title": "Lista de Tarefas",
-          "example-text": "- [x] Escrever Código\n- [ ] Revisar Código\n- [ ] Implantar",
-          "example-file": ""
+          "exampleText": "- [x] Escrever Código\n- [ ] Revisar Código\n- [ ] Implantar",
+          "exampleFile": ""
         }
       ]
     },
@@ -222,8 +227,8 @@
         {
           "id": 0,
           "title": "Exemplo Misto",
-          "example-text": "# Título\nTexto com `código inline` e um [link](https://example.com).\n\n```bash\necho Olá\n```",
-          "example-file": ""
+          "exampleText": "# Título\nTexto com `código inline` e um [link](https://example.com).\n\n```bash\necho Olá\n```",
+          "exampleFile": ""
         }
       ]
     },
@@ -234,8 +239,8 @@
         {
           "id": 0,
           "title": "Modelo Básico de Guia do Usuário",
-          "example-text": "# Guia do Usuário\n\n## Introdução\nBem-vindo!\n\n## Características\n- Fácil\n- Rápido\n\n## Suporte\nEntre em contato conosco em [suporte@example.com](mailto:suporte@example.com).",
-          "example-file": ""
+          "exampleText": "# Guia do Usuário\n\n## Introdução\nBem-vindo!\n\n## Características\n- Fácil\n- Rápido\n\n## Suporte\nEntre em contato conosco em [suporte@example.com](mailto:suporte@example.com).",
+          "exampleFile": ""
         }
       ]
     }

@@ -1,0 +1,27 @@
+{
+    "id": "dracula-dark",
+    "name": "Dracula Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#282A36",
+        "primary": "#BD93F9",
+        "secondary": "#343746",
+        "text": "#F8F8F2",
+        "textSecondary": "#B4BCDD",
+        "cardBackground": "#21222C",
+        "cardBorder": "#44475A",
+        "error": "#FF6E6E",
+        "success": "#50FA7B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(40, 42, 54, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(40, 42, 54, 0.92)"
+        }
+    }
+}

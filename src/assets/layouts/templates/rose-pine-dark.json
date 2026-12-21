@@ -1,0 +1,27 @@
+{
+    "id": "rose-pine-dark",
+    "name": "Rosé Pine Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#191724",
+        "primary": "#EBBCBA",
+        "secondary": "#26233A",
+        "text": "#E0DEF4",
+        "textSecondary": "#A5A1C2",
+        "cardBackground": "#1F1D2E",
+        "cardBorder": "#403D52",
+        "error": "#EB6F92",
+        "success": "#9CCFD8"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(25, 23, 36, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(25, 23, 36, 0.92)"
+        }
+    }
+}

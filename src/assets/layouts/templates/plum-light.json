@@ -1,0 +1,27 @@
+{
+    "id": "plum-light",
+    "name": "Plum Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FCF8FC",
+        "primary": "#CA164C",
+        "secondary": "#F0E5F0",
+        "text": "#2D1A2D",
+        "textSecondary": "#6E546E",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#DEC9DE",
+        "error": "#CB1030",
+        "success": "#267346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(252, 248, 252, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(252, 248, 252, 0.92)"
+        }
+    }
+}

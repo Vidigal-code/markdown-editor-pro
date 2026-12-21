@@ -1,0 +1,27 @@
+{
+    "id": "ruby-dark",
+    "name": "Ruby Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1A0B0E",
+        "primary": "#F76C7C",
+        "secondary": "#2E141A",
+        "text": "#FBE7EA",
+        "textSecondary": "#C79EA5",
+        "cardBackground": "#231015",
+        "cardBorder": "#4E232C",
+        "error": "#FF8A65",
+        "success": "#6FCF97"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(26, 11, 14, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(26, 11, 14, 0.92)"
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "id": "horizon-light",
+    "name": "Horizon Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FDF0ED",
+        "primary": "#B5334F",
+        "secondary": "#F9DDD5",
+        "text": "#2C2230",
+        "textSecondary": "#6B5660",
+        "cardBackground": "#FFF8F6",
+        "cardBorder": "#EFCDC3",
+        "error": "#B8173E",
+        "success": "#0A7350"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(253, 240, 237, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(253, 240, 237, 0.92)"
+        }
+    }
+}

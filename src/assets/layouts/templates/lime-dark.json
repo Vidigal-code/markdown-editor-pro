@@ -1,0 +1,27 @@
+{
+    "id": "lime-dark",
+    "name": "Lime Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#181C11",
+        "primary": "#B1E755",
+        "secondary": "#2D3621",
+        "text": "#ECEFE6",
+        "textSecondary": "#B0B9A2",
+        "cardBackground": "#202617",
+        "cardBorder": "#485436",
+        "error": "#F4768B",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(24, 28, 17, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(24, 28, 17, 0.92)"
+        }
+    }
+}

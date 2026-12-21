@@ -1,0 +1,27 @@
+{
+    "id": "night-owl-dark",
+    "name": "Night Owl Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#011627",
+        "primary": "#82AAFF",
+        "secondary": "#0B2942",
+        "text": "#D6DEEB",
+        "textSecondary": "#8FA7BC",
+        "cardBackground": "#01111D",
+        "cardBorder": "#1D3B53",
+        "error": "#FF6B68",
+        "success": "#22DA6E"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(1, 22, 39, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(1, 22, 39, 0.92)"
+        }
+    }
+}

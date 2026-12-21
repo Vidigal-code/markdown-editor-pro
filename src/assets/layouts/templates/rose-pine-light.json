@@ -1,0 +1,27 @@
+{
+    "id": "rose-pine-light",
+    "name": "Rosé Pine Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FAF4ED",
+        "primary": "#A3485A",
+        "secondary": "#F2E9E1",
+        "text": "#464261",
+        "textSecondary": "#67637F",
+        "cardBackground": "#FFFAF3",
+        "cardBorder": "#DFDAD9",
+        "error": "#A83A5B",
+        "success": "#286983"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(250, 244, 237, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(250, 244, 237, 0.92)"
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "id": "kanagawa-light",
+    "name": "Kanagawa Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F2ECBC",
+        "primary": "#3F5F92",
+        "secondary": "#E4DCAA",
+        "text": "#43435A",
+        "textSecondary": "#5F5A4A",
+        "cardBackground": "#E9E2B0",
+        "cardBorder": "#CFC596",
+        "error": "#B0303A",
+        "success": "#4C6A33"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(242, 236, 188, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(242, 236, 188, 0.92)"
+        }
+    }
+}

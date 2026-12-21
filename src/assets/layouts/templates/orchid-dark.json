@@ -1,0 +1,27 @@
+{
+    "id": "orchid-dark",
+    "name": "Orchid Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1C1119",
+        "primary": "#EA57B4",
+        "secondary": "#362130",
+        "text": "#EFE6ED",
+        "textSecondary": "#B9A2B2",
+        "cardBackground": "#261722",
+        "cardBorder": "#54364B",
+        "error": "#F25F77",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(28, 17, 25, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(28, 17, 25, 0.92)"
+        }
+    }
+}

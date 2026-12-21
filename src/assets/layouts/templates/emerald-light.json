@@ -1,0 +1,27 @@
+{
+    "id": "emerald-light",
+    "name": "Emerald Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F0FDF6",
+        "primary": "#047857",
+        "secondary": "#D9F7E7",
+        "text": "#0A2E20",
+        "textSecondary": "#44695A",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#B5E6CE",
+        "error": "#BE123C",
+        "success": "#047857"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(240, 253, 246, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(240, 253, 246, 0.92)"
+        }
+    }
+}

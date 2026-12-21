@@ -1,0 +1,27 @@
+{
+    "id": "material-light",
+    "name": "Material Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FAFAFA",
+        "primary": "#00796B",
+        "secondary": "#E7EAEC",
+        "text": "#263238",
+        "textSecondary": "#4F6873",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#CFD8DC",
+        "error": "#C62828",
+        "success": "#2E7D32"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(250, 250, 250, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(250, 250, 250, 0.92)"
+        }
+    }
+}

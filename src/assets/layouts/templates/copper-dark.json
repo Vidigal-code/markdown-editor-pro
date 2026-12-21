@@ -1,0 +1,27 @@
+{
+    "id": "copper-dark",
+    "name": "Copper Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1C1612",
+        "primary": "#6ECFBB",
+        "secondary": "#352922",
+        "text": "#EFE9E6",
+        "textSecondary": "#B8ABA3",
+        "cardBackground": "#251D18",
+        "cardBorder": "#524137",
+        "error": "#F3687F",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(28, 22, 18, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(28, 22, 18, 0.92)"
+        }
+    }
+}

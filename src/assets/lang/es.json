@@ -8,11 +8,15 @@
   "textMessageCustomExampleList": "Lista de ejemplos personalizada",
   "textErrorGitHubUserRequired": "Se requiere el nombre de usuario de GitHub.",
   "textErrorReadmeNotFound": "README no encontrado o el repositorio no existe.",
+  "textErrorLoadFile": "No se pudo cargar el archivo.",
+  "textErrorExport": "No se pudo exportar el documento. Comprueba si las ventanas emergentes están bloqueadas.",
   "textSelectMarkdownFile": "Por favor, seleccione un archivo Markdown (.md).",
   "textAdvancedOptions": "Opciones avanzadas",
   "textNormalOptions": "Opciones normales",
   "textOptions": "Opciones",
   "textFocusMode": "Modo enfoque",
+  "textLightMode": "Modo claro",
+  "textDarkMode": "Modo oscuro",
   "textShowTools": "Mostrar herramientas",
   "textBack": "Volver",
   "textAreaPlaceholderEditor": "Escribe tu markdown aquí",
@@ -38,6 +42,7 @@
   "textEditor": "Editor",
   "textExamples": {
     "textEdit": "Editar",
+    "textDelete": "Eliminar",
     "textSaveEdit": "Guardar Editar",
     "textSelected": "Seleccionado",
     "textCategory": "Categoría",
@@ -66,8 +71,8 @@
         {
           "id": 0,
           "title": "Ejemplo de Markdown Básico",
-          "example-text": "# Markdown Básico\n\nEste es un ejemplo básico de sintaxis Markdown:\n\n- **Texto en negrita**\n- *Texto en cursiva*\n- [Enlace](https://example.com)\n\n## Subtítulo\n1. Primer elemento\n2. Segundo elemento\n\n```python\n# Ejemplo de código Python\nprint('¡Hola, Mundo!')\n```",
-          "example-file": ""
+          "exampleText": "# Markdown Básico\n\nEste es un ejemplo básico de sintaxis Markdown:\n\n- **Texto en negrita**\n- *Texto en cursiva*\n- [Enlace](https://example.com)\n\n## Subtítulo\n1. Primer elemento\n2. Segundo elemento\n\n```python\n# Ejemplo de código Python\nprint('¡Hola, Mundo!')\n```",
+          "exampleFile": ""
         }
       ]
     },
@@ -78,8 +83,8 @@
         {
           "id": 0,
           "title": "Markdown GitHub Flavored",
-          "example-text": "# Markdown GitHub Flavored\n\n## Características\n- Tablas\n- Listas de Tareas\n\n| Característica | Descripción |\n|----------------|-------------|\n| Tabla          | Muestra datos en filas y columnas |\n\n- [ ] Tarea 1\n- [x] Tarea 2 (completada)",
-          "example-file": ""
+          "exampleText": "# Markdown GitHub Flavored\n\n## Características\n- Tablas\n- Listas de Tareas\n\n| Característica | Descripción |\n|----------------|-------------|\n| Tabla          | Muestra datos en filas y columnas |\n\n- [ ] Tarea 1\n- [x] Tarea 2 (completada)",
+          "exampleFile": ""
         }
       ]
     },
@@ -90,8 +95,8 @@
         {
           "id": 0,
           "title": "Plantilla de Documento",
-          "example-text": "# Título del Proyecto\n\n## Descripción\nProporcione una breve descripción del proyecto.\n\n## Instalación\n1. Paso 1\n2. Paso 2\n\n## Uso\nInstrucciones sobre cómo usar el proyecto.",
-          "example-file": ""
+          "exampleText": "# Título del Proyecto\n\n## Descripción\nProporcione una breve descripción del proyecto.\n\n## Instalación\n1. Paso 1\n2. Paso 2\n\n## Uso\nInstrucciones sobre cómo usar el proyecto.",
+          "exampleFile": ""
         }
       ]
     },
@@ -102,8 +107,8 @@
         {
           "id": 0,
           "title": "Listas Ordenadas y No Ordenadas",
-          "example-text": "## No Ordenada\n- Elemento A\n- Elemento B\n\n## Ordenada\n1. Primero\n2. Segundo",
-          "example-file": ""
+          "exampleText": "## No Ordenada\n- Elemento A\n- Elemento B\n\n## Ordenada\n1. Primero\n2. Segundo",
+          "exampleFile": ""
         }
       ]
     },
@@ -114,8 +119,8 @@
         {
           "id": 0,
           "title": "Ejemplo en JavaScript",
-          "example-text": "```javascript\nfunction saludar(nombre) {\n  console.log(`¡Hola, ${nombre}!`);\n}\nsaludar('Mundo');\n```",
-          "example-file": ""
+          "exampleText": "```javascript\nfunction saludar(nombre) {\n  console.log(`¡Hola, ${nombre}!`);\n}\nsaludar('Mundo');\n```",
+          "exampleFile": ""
         }
       ]
     },
@@ -126,8 +131,8 @@
         {
           "id": 0,
           "title": "Ejemplo en HTML",
-          "example-text": "```html\n<!DOCTYPE html>\n<html>\n<head><title>Página</title></head>\n<body><h1>Hola</h1></body>\n</html>\n```",
-          "example-file": ""
+          "exampleText": "```html\n<!DOCTYPE html>\n<html>\n<head><title>Página</title></head>\n<body><h1>Hola</h1></body>\n</html>\n```",
+          "exampleFile": ""
         }
       ]
     },
@@ -138,8 +143,8 @@
         {
           "id": 0,
           "title": "Ejemplo de Cita",
-          "example-text": "> Esta es una cita.\n> Se extiende por varias líneas.\n\nUtilízala para citas o notas.",
-          "example-file": ""
+          "exampleText": "> Esta es una cita.\n> Se extiende por varias líneas.\n\nUtilízala para citas o notas.",
+          "exampleFile": ""
         }
       ]
     },
@@ -150,8 +155,8 @@
         {
           "id": 0,
           "title": "Ejemplo de Imagen",
-          "example-text": "![Texto alternativo](https://via.placeholder.com/150)\n\nAquí está una imagen de ejemplo.",
-          "example-file": ""
+          "exampleText": "![Texto alternativo](https://via.placeholder.com/150)\n\nAquí está una imagen de ejemplo.",
+          "exampleFile": ""
         }
       ]
     },
@@ -162,8 +167,8 @@
         {
           "id": 0,
           "title": "Código Inline y Escape",
-          "example-text": "`código en línea` y \\*asteriscos escapados\\* se muestran aquí.",
-          "example-file": ""
+          "exampleText": "`código en línea` y \\*asteriscos escapados\\* se muestran aquí.",
+          "exampleFile": ""
         }
       ]
     },
@@ -174,8 +179,8 @@
         {
           "id": 0,
           "title": "Tabla en Markdown",
-          "example-text": "| Nombre | Edad |\n|--------|------|\n| Ana    | 24   |\n| Juan   | 30   |",
-          "example-file": ""
+          "exampleText": "| Nombre | Edad |\n|--------|------|\n| Ana    | 24   |\n| Juan   | 30   |",
+          "exampleFile": ""
         }
       ]
     },
@@ -186,8 +191,8 @@
         {
           "id": 0,
           "title": "Niveles de Encabezados",
-          "example-text": "# H1\n## H2\n### H3\n#### H4\n##### H5\n###### H6",
-          "example-file": ""
+          "exampleText": "# H1\n## H2\n### H3\n#### H4\n##### H5\n###### H6",
+          "exampleFile": ""
         }
       ]
     },
@@ -198,8 +203,8 @@
         {
           "id": 0,
           "title": "Variaciones de Enlaces",
-          "example-text": "[OpenAI](https://openai.com) o <https://openai.com> funcionan igualmente.",
-          "example-file": ""
+          "exampleText": "[OpenAI](https://openai.com) o <https://openai.com> funcionan igualmente.",
+          "exampleFile": ""
         }
       ]
     },
@@ -210,8 +215,8 @@
         {
           "id": 0,
           "title": "Lista de Tareas",
-          "example-text": "- [x] Escribir código\n- [ ] Revisar código\n- [ ] Implementar",
-          "example-file": ""
+          "exampleText": "- [x] Escribir código\n- [ ] Revisar código\n- [ ] Implementar",
+          "exampleFile": ""
         }
       ]
     },
@@ -222,8 +227,8 @@
         {
           "id": 0,
           "title": "Ejemplo Mixto",
-          "example-text": "# Título\nTexto con `código en línea` y un [enlace](https://example.com).\n\n```bash\necho Hola\n```",
-          "example-file": ""
+          "exampleText": "# Título\nTexto con `código en línea` y un [enlace](https://example.com).\n\n```bash\necho Hola\n```",
+          "exampleFile": ""
         }
       ]
     },
@@ -234,8 +239,8 @@
         {
           "id": 0,
           "title": "Modelo Básico de Guía del Usuario",
-          "example-text": "# Guía del Usuario\n\n## Introducción\n¡Bienvenido!\n\n## Características\n- Fácil\n- Rápido\n\n## Soporte\nContáctenos en [soporte@example.com](mailto:soporte@example.com).",
-          "example-file": ""
+          "exampleText": "# Guía del Usuario\n\n## Introducción\n¡Bienvenido!\n\n## Características\n- Fácil\n- Rápido\n\n## Soporte\nContáctenos en [soporte@example.com](mailto:soporte@example.com).",
+          "exampleFile": ""
         }
       ]
     }

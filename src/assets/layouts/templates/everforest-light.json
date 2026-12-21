@@ -1,0 +1,27 @@
+{
+    "id": "everforest-light",
+    "name": "Everforest Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FDF6E3",
+        "primary": "#536B00",
+        "secondary": "#F0EDD8",
+        "text": "#4A555B",
+        "textSecondary": "#5C6A72",
+        "cardBackground": "#F4F0D9",
+        "cardBorder": "#DDD8BE",
+        "error": "#C23330",
+        "success": "#536B00"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(253, 246, 227, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(253, 246, 227, 0.92)"
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "id": "solarized-light",
+    "name": "Solarized Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FDF6E3",
+        "primary": "#1A6DA8",
+        "secondary": "#EEE8D5",
+        "text": "#2F444B",
+        "textSecondary": "#556A72",
+        "cardBackground": "#F5EEDB",
+        "cardBorder": "#D9D2BE",
+        "error": "#C02A28",
+        "success": "#5F6E00"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(253, 246, 227, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(253, 246, 227, 0.92)"
+        }
+    }
+}

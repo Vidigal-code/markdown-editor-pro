@@ -1,0 +1,27 @@
+{
+    "id": "monokai-dark",
+    "name": "Monokai Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#272822",
+        "primary": "#A6E22E",
+        "secondary": "#3A3B34",
+        "text": "#F8F8F2",
+        "textSecondary": "#BDB9A2",
+        "cardBackground": "#1E1F1A",
+        "cardBorder": "#4A4B42",
+        "error": "#FF6C9A",
+        "success": "#A6E22E"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(39, 40, 34, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(39, 40, 34, 0.92)"
+        }
+    }
+}

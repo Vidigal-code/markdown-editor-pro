@@ -1,0 +1,27 @@
+{
+    "id": "palenight-dark",
+    "name": "Palenight Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#292D3E",
+        "primary": "#C792EA",
+        "secondary": "#34324A",
+        "text": "#D5DAF0",
+        "textSecondary": "#A6ACCD",
+        "cardBackground": "#222635",
+        "cardBorder": "#444A66",
+        "error": "#FF7B8A",
+        "success": "#C3E88D"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(41, 45, 62, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(41, 45, 62, 0.92)"
+        }
+    }
+}

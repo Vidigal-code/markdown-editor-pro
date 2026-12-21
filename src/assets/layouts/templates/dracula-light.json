@@ -1,0 +1,27 @@
+{
+    "id": "dracula-light",
+    "name": "Dracula Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FFFBEB",
+        "primary": "#644AC9",
+        "secondary": "#EFEAD8",
+        "text": "#1F1F1F",
+        "textSecondary": "#635D4B",
+        "cardBackground": "#F5F0DE",
+        "cardBorder": "#CFCFDE",
+        "error": "#CB3A2A",
+        "success": "#14710A"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(255, 251, 235, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(255, 251, 235, 0.92)"
+        }
+    }
+}

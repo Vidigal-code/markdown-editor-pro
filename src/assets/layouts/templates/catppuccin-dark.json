@@ -1,0 +1,27 @@
+{
+    "id": "catppuccin-dark",
+    "name": "Catppuccin Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1E1E2E",
+        "primary": "#CBA6F7",
+        "secondary": "#313244",
+        "text": "#CDD6F4",
+        "textSecondary": "#A6ADC8",
+        "cardBackground": "#181825",
+        "cardBorder": "#45475A",
+        "error": "#F38BA8",
+        "success": "#A6E3A1"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(30, 30, 46, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(30, 30, 46, 0.92)"
+        }
+    }
+}

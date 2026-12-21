@@ -1,0 +1,27 @@
+{
+    "id": "palenight-light",
+    "name": "Palenight Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F6F5FC",
+        "primary": "#7C3FB0",
+        "secondary": "#E9E6F6",
+        "text": "#33344A",
+        "textSecondary": "#5E6080",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#D6D3EA",
+        "error": "#C2274B",
+        "success": "#3F7420"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(246, 245, 252, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(246, 245, 252, 0.92)"
+        }
+    }
+}

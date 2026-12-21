@@ -1,0 +1,27 @@
+{
+    "id": "cherry-light",
+    "name": "Cherry Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FCF7F9",
+        "primary": "#C90D33",
+        "secondary": "#F3E3E7",
+        "text": "#31171D",
+        "textSecondary": "#724F58",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#E2C5CC",
+        "error": "#CB1030",
+        "success": "#267346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(252, 247, 249, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(252, 247, 249, 0.92)"
+        }
+    }
+}

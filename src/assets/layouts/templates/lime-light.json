@@ -1,0 +1,27 @@
+{
+    "id": "lime-light",
+    "name": "Lime Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FAFCF8",
+        "primary": "#507411",
+        "secondary": "#ECF1E4",
+        "text": "#262E19",
+        "textSecondary": "#646F53",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#D6DFC8",
+        "error": "#D01131",
+        "success": "#287748"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(250, 252, 248, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(250, 252, 248, 0.92)"
+        }
+    }
+}
