@@ -1,0 +1,27 @@
+{
+    "id": "orchid-light",
+    "name": "Orchid Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FCF8FB",
+        "primary": "#BF1881",
+        "secondary": "#F1E4ED",
+        "text": "#2E1928",
+        "textSecondary": "#6F5366",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#DFC8D8",
+        "error": "#CB1030",
+        "success": "#267346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(252, 248, 251, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(252, 248, 251, 0.92)"
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "id": "peach-light",
+    "name": "Peach Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FCF9F8",
+        "primary": "#C0300C",
+        "secondary": "#F1E7E4",
+        "text": "#2E1E19",
+        "textSecondary": "#6F5953",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#DFCEC8",
+        "error": "#CB1030",
+        "success": "#267346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(252, 249, 248, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(252, 249, 248, 0.92)"
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "id": "honey-dark",
+    "name": "Honey Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1E1910",
+        "primary": "#F7C245",
+        "secondary": "#392F1D",
+        "text": "#F1ECE4",
+        "textSecondary": "#BDB29E",
+        "cardBackground": "#282115",
+        "cardBorder": "#594A31",
+        "error": "#F47187",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(30, 25, 16, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(30, 25, 16, 0.92)"
+        }
+    }
+}

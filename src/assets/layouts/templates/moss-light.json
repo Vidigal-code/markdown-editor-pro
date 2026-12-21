@@ -1,0 +1,27 @@
+{
+    "id": "moss-light",
+    "name": "Moss Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FAFBF9",
+        "primary": "#646F20",
+        "secondary": "#EAEFE6",
+        "text": "#222B1D",
+        "textSecondary": "#5F6A58",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#D2DBCC",
+        "error": "#D01131",
+        "success": "#287748"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(250, 251, 249, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(250, 251, 249, 0.92)"
+        }
+    }
+}

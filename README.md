@@ -58,6 +58,8 @@ Theme families come in dark and light versions (`default` is light only). To add
 1. Create `src/assets/layouts/templates/<name>-dark.json` and `<name>-light.json`.
 2. Register both in the `layouts` list of `src/assets/layouts/config.json`, using `<name>-1-dark` and `<name>-1-light` as `supportsLightAndDarkModesReference`.
 
+`npm run test` checks that every template is registered, paired and readable (WCAG AA). Pushing to `main` runs lint, tests and build, and publishes to GitHub Pages only if all of them pass.
+
 `config.json` also defines `hideThemeSelector`, `langDefault` and `themeDefault`.
 
 ## Example

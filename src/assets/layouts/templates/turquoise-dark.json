@@ -1,0 +1,27 @@
+{
+    "id": "turquoise-dark",
+    "name": "Turquoise Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#0E2020",
+        "primary": "#58E4DB",
+        "secondary": "#1A3C3D",
+        "text": "#E4F0F1",
+        "textSecondary": "#9DBDBE",
+        "cardBackground": "#122A2B",
+        "cardBorder": "#2C5C5E",
+        "error": "#F58093",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(14, 32, 32, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(14, 32, 32, 0.92)"
+        }
+    }
+}

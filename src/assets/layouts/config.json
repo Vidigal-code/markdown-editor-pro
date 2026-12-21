@@ -751,6 +751,406 @@
             "supportsLightAndDarkModes": true,
             "supportsLightAndDarkModesReference": "arctic-1-light",
             "mode": "light"
+        },
+        {
+            "id": "nebula-dark",
+            "name": "Nebula Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/nebula-dark.json",
+            "preview": "Cosmic violet palette with magenta accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "nebula-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "nebula-light",
+            "name": "Nebula Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/nebula-light.json",
+            "preview": "Cosmic violet palette with magenta accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "nebula-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "autumn-dark",
+            "name": "Autumn Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/autumn-dark.json",
+            "preview": "Fallen leaves palette with burnt orange accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "autumn-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "autumn-light",
+            "name": "Autumn Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/autumn-light.json",
+            "preview": "Fallen leaves palette with burnt orange accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "autumn-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "cobalt-dark",
+            "name": "Cobalt Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/cobalt-dark.json",
+            "preview": "Deep cobalt palette with golden accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "cobalt-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "cobalt-light",
+            "name": "Cobalt Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/cobalt-light.json",
+            "preview": "Deep cobalt palette with golden accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "cobalt-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "graphite-dark",
+            "name": "Graphite Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/graphite-dark.json",
+            "preview": "Neutral graphite palette with cool cyan accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "graphite-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "graphite-light",
+            "name": "Graphite Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/graphite-light.json",
+            "preview": "Neutral graphite palette with cool cyan accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "graphite-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "grape-dark",
+            "name": "Grape Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/grape-dark.json",
+            "preview": "Ripe grape palette with purple accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "grape-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "grape-light",
+            "name": "Grape Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/grape-light.json",
+            "preview": "Ripe grape palette with purple accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "grape-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "peach-dark",
+            "name": "Peach Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/peach-dark.json",
+            "preview": "Soft peach palette with warm coral accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "peach-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "peach-light",
+            "name": "Peach Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/peach-light.json",
+            "preview": "Soft peach palette with warm coral accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "peach-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "lime-dark",
+            "name": "Lime Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/lime-dark.json",
+            "preview": "Citrus palette with zesty lime accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "lime-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "lime-light",
+            "name": "Lime Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/lime-light.json",
+            "preview": "Citrus palette with zesty lime accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "lime-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "copper-dark",
+            "name": "Copper Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/copper-dark.json",
+            "preview": "Aged copper palette with patina green accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "copper-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "copper-light",
+            "name": "Copper Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/copper-light.json",
+            "preview": "Aged copper palette with patina green accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "copper-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "jade-dark",
+            "name": "Jade Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/jade-dark.json",
+            "preview": "Polished jade palette with teal green accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "jade-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "jade-light",
+            "name": "Jade Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/jade-light.json",
+            "preview": "Polished jade palette with teal green accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "jade-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "storm-dark",
+            "name": "Storm Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/storm-dark.json",
+            "preview": "Stormy sky palette with lightning yellow accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "storm-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "storm-light",
+            "name": "Storm Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/storm-light.json",
+            "preview": "Stormy sky palette with lightning yellow accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "storm-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "honey-dark",
+            "name": "Honey Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/honey-dark.json",
+            "preview": "Golden honey palette with amber accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "honey-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "honey-light",
+            "name": "Honey Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/honey-light.json",
+            "preview": "Golden honey palette with amber accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "honey-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "orchid-dark",
+            "name": "Orchid Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/orchid-dark.json",
+            "preview": "Tropical orchid palette with fuchsia accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "orchid-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "orchid-light",
+            "name": "Orchid Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/orchid-light.json",
+            "preview": "Tropical orchid palette with fuchsia accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "orchid-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "glacier-dark",
+            "name": "Glacier Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/glacier-dark.json",
+            "preview": "Frozen glacier palette with polar blue accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "glacier-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "glacier-light",
+            "name": "Glacier Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/glacier-light.json",
+            "preview": "Frozen glacier palette with polar blue accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "glacier-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "volcano-dark",
+            "name": "Volcano Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/volcano-dark.json",
+            "preview": "Volcanic rock palette with lava red accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "volcano-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "volcano-light",
+            "name": "Volcano Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/volcano-light.json",
+            "preview": "Volcanic rock palette with lava red accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "volcano-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "denim-dark",
+            "name": "Denim Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/denim-dark.json",
+            "preview": "Washed denim palette with stitched orange accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "denim-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "denim-light",
+            "name": "Denim Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/denim-light.json",
+            "preview": "Washed denim palette with stitched orange accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "denim-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "moss-dark",
+            "name": "Moss Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/moss-dark.json",
+            "preview": "Quiet moss palette with olive accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "moss-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "moss-light",
+            "name": "Moss Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/moss-light.json",
+            "preview": "Quiet moss palette with olive accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "moss-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "plum-dark",
+            "name": "Plum Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/plum-dark.json",
+            "preview": "Dark plum palette with rose accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "plum-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "plum-light",
+            "name": "Plum Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/plum-light.json",
+            "preview": "Dark plum palette with rose accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "plum-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "sandstone-dark",
+            "name": "Sandstone Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/sandstone-dark.json",
+            "preview": "Layered sandstone palette with turquoise accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "sandstone-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "sandstone-light",
+            "name": "Sandstone Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/sandstone-light.json",
+            "preview": "Layered sandstone palette with turquoise accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "sandstone-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "turquoise-dark",
+            "name": "Turquoise Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/turquoise-dark.json",
+            "preview": "Tropical lagoon palette with turquoise accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "turquoise-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "turquoise-light",
+            "name": "Turquoise Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/turquoise-light.json",
+            "preview": "Tropical lagoon palette with turquoise accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "turquoise-1-light",
+            "mode": "light"
+        },
+        {
+            "id": "cherry-dark",
+            "name": "Cherry Dark",
+            "author": "Kauan Vidigal",
+            "file": "templates/cherry-dark.json",
+            "preview": "Black cherry palette with vivid cherry accents (dark)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "cherry-1-dark",
+            "mode": "dark"
+        },
+        {
+            "id": "cherry-light",
+            "name": "Cherry Light",
+            "author": "Kauan Vidigal",
+            "file": "templates/cherry-light.json",
+            "preview": "Black cherry palette with vivid cherry accents (light)",
+            "supportsLightAndDarkModes": true,
+            "supportsLightAndDarkModesReference": "cherry-1-light",
+            "mode": "light"
         }
     ]
 }

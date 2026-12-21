@@ -1,0 +1,27 @@
+{
+    "id": "jade-light",
+    "name": "Jade Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F7FDFB",
+        "primary": "#1C7856",
+        "secondary": "#E2F4EF",
+        "text": "#15322A",
+        "textSecondary": "#4B7167",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#C3E4DB",
+        "error": "#D01131",
+        "success": "#297A4B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(247, 253, 251, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(247, 253, 251, 0.92)"
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "id": "storm-dark",
+    "name": "Storm Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#13151B",
+        "primary": "#F5DE47",
+        "secondary": "#242833",
+        "text": "#E7E9EE",
+        "textSecondary": "#A5AAB6",
+        "cardBackground": "#191C24",
+        "cardBorder": "#3A4050",
+        "error": "#F25F77",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(19, 21, 27, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(19, 21, 27, 0.92)"
+        }
+    }
+}

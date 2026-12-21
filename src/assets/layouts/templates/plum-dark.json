@@ -1,0 +1,27 @@
+{
+    "id": "plum-dark",
+    "name": "Plum Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1C121C",
+        "primary": "#EE638D",
+        "secondary": "#352235",
+        "text": "#EFE6EF",
+        "textSecondary": "#B8A3B8",
+        "cardBackground": "#251825",
+        "cardBorder": "#523752",
+        "error": "#F25F77",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(28, 18, 28, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(28, 18, 28, 0.92)"
+        }
+    }
+}

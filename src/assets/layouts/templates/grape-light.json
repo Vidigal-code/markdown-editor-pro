@@ -1,0 +1,27 @@
+{
+    "id": "grape-light",
+    "name": "Grape Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FBF7FD",
+        "primary": "#9416CA",
+        "secondary": "#EFE2F3",
+        "text": "#2B1631",
+        "textSecondary": "#6A4E74",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#DBC4E3",
+        "error": "#CB1030",
+        "success": "#267346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(251, 247, 253, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(251, 247, 253, 0.92)"
+        }
+    }
+}

@@ -22,6 +22,17 @@ describe('layouts', () => {
         ids.forEach((id) => expect(() => getThemeByLayoutId(id)).not.toThrow());
     });
 
+    it('registers every template file with matching metadata', () => {
+        const templates = import.meta.glob<{ id: string; name: string; mode: string }>(
+            './templates/*.json',
+            {eager: true, import: 'default'}
+        );
+        const registered = getAllLayouts().map(({file, id, name, mode}) => [`./${file}`, {id, name, mode}]);
+
+        expect(Object.keys(templates)).toHaveLength(registered.length);
+        expect(templates).toMatchObject(Object.fromEntries(registered));
+    });
+
     it.each(families.filter((family) => family !== 'default'))('switches %s between dark and light', (family) => {
         expect(resolveLayoutIdForModeSwitch(`${family}-dark`, 'light')).toBe(`${family}-light`);
         expect(resolveLayoutIdForModeSwitch(`${family}-light`, 'dark')).toBe(`${family}-dark`);

@@ -1,0 +1,27 @@
+{
+    "id": "cherry-dark",
+    "name": "Cherry Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#1E1014",
+        "primary": "#F45777",
+        "secondary": "#381E25",
+        "text": "#F1E4E8",
+        "textSecondary": "#BC9FA6",
+        "cardBackground": "#28151A",
+        "cardBorder": "#57323C",
+        "error": "#F25F77",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(30, 16, 20, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(30, 16, 20, 0.92)"
+        }
+    }
+}

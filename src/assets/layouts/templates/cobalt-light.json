@@ -1,0 +1,27 @@
+{
+    "id": "cobalt-light",
+    "name": "Cobalt Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F6F9FD",
+        "primary": "#7C6003",
+        "secondary": "#DEE8F7",
+        "text": "#142034",
+        "textSecondary": "#4E5D74",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#BECFE9",
+        "error": "#CB1030",
+        "success": "#267346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(246, 249, 253, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(246, 249, 253, 0.92)"
+        }
+    }
+}

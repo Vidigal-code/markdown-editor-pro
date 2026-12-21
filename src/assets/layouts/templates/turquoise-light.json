@@ -1,0 +1,27 @@
+{
+    "id": "turquoise-light",
+    "name": "Turquoise Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F7FDFD",
+        "primary": "#137670",
+        "secondary": "#E0F5F5",
+        "text": "#143334",
+        "textSecondary": "#4E7374",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#C1E5E7",
+        "error": "#D01131",
+        "success": "#297A4B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(247, 253, 253, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(247, 253, 253, 0.92)"
+        }
+    }
+}

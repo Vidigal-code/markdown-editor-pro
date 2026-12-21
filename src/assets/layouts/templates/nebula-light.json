@@ -1,0 +1,27 @@
+{
+    "id": "nebula-light",
+    "name": "Nebula Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F9F7FD",
+        "primary": "#B80F96",
+        "secondary": "#E8E1F5",
+        "text": "#1F1434",
+        "textSecondary": "#5C4E74",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#CFC2E6",
+        "error": "#C6102E",
+        "success": "#256F44"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(249, 247, 253, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(249, 247, 253, 0.92)"
+        }
+    }
+}

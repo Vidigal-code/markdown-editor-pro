@@ -1,0 +1,27 @@
+{
+    "id": "glacier-light",
+    "name": "Glacier Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F7FBFD",
+        "primary": "#0E6EAF",
+        "secondary": "#E2EFF3",
+        "text": "#162A31",
+        "textSecondary": "#4E6A74",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#C4DBE3",
+        "error": "#D01131",
+        "success": "#287748"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(247, 251, 253, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(247, 251, 253, 0.92)"
+        }
+    }
+}

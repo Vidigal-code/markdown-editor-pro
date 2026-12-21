@@ -1,0 +1,27 @@
+{
+    "id": "volcano-light",
+    "name": "Volcano Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FBF9F9",
+        "primary": "#C7240A",
+        "secondary": "#EEE8E7",
+        "text": "#2A1F1E",
+        "textSecondary": "#695B59",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#DACFCD",
+        "error": "#CB1030",
+        "success": "#267346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(251, 249, 249, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(251, 249, 249, 0.92)"
+        }
+    }
+}

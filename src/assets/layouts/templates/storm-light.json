@@ -1,0 +1,27 @@
+{
+    "id": "storm-light",
+    "name": "Storm Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F8F9FB",
+        "primary": "#746606",
+        "secondary": "#E6E9EF",
+        "text": "#1C212B",
+        "textSecondary": "#565D6B",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#CBD0DC",
+        "error": "#CB1030",
+        "success": "#267346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(248, 249, 251, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(248, 249, 251, 0.92)"
+        }
+    }
+}

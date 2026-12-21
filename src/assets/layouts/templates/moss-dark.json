@@ -1,0 +1,27 @@
+{
+    "id": "moss-dark",
+    "name": "Moss Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#161B13",
+        "primary": "#C5D369",
+        "secondary": "#2A3224",
+        "text": "#EAEEE7",
+        "textSecondary": "#ACB5A6",
+        "cardBackground": "#1E231A",
+        "cardBorder": "#434F3B",
+        "error": "#F36D83",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(22, 27, 19, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(22, 27, 19, 0.92)"
+        }
+    }
+}

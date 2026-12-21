@@ -1,0 +1,27 @@
+{
+    "id": "graphite-light",
+    "name": "Graphite Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#F9FAFA",
+        "primary": "#177082",
+        "secondary": "#E9EBEC",
+        "text": "#212426",
+        "textSecondary": "#5D6164",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#D1D4D7",
+        "error": "#D01131",
+        "success": "#267346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(249, 250, 250, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(249, 250, 250, 0.92)"
+        }
+    }
+}

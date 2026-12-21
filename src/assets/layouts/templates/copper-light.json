@@ -1,0 +1,27 @@
+{
+    "id": "copper-light",
+    "name": "Copper Light",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "light",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#FCF9F8",
+        "primary": "#267363",
+        "secondary": "#F0E9E5",
+        "text": "#2D211A",
+        "textSecondary": "#6E5D54",
+        "cardBackground": "#FFFFFF",
+        "cardBorder": "#DED1C9",
+        "error": "#CB1030",
+        "success": "#267346"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(252, 249, 248, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(252, 249, 248, 0.92)"
+        }
+    }
+}

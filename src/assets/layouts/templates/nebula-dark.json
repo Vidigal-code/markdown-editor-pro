@@ -1,0 +1,27 @@
+{
+    "id": "nebula-dark",
+    "name": "Nebula Dark",
+    "author": "Kauan Vidigal",
+    "version": "1.0.0",
+    "mode": "dark",
+    "supportsLightAndDarkModes": true,
+    "colors": {
+        "background": "#150E20",
+        "primary": "#F04CD0",
+        "secondary": "#271B3C",
+        "text": "#E9E4F1",
+        "textSecondary": "#A99DBE",
+        "cardBackground": "#1B132A",
+        "cardBorder": "#3F2D5C",
+        "error": "#F25F77",
+        "success": "#5EC98B"
+    },
+    "components": {
+        "header": {
+            "backgroundColor": "rgba(21, 14, 32, 0.92)"
+        },
+        "footer": {
+            "backgroundColor": "rgba(21, 14, 32, 0.92)"
+        }
+    }
+}
