@@ -4,15 +4,20 @@ import {useCustomExamples} from '../../hooks/useCustomExamples.ts';
 import type {ExampleListCustomProps} from '../../type/Interface.ts';
 import {pickRandom} from '../../utils/random.ts';
 import InlineForm from './InlineForm.tsx';
-import {ExampleButton, ExampleItem, ExampleListContainer} from './styleds/exampleList.styles.ts';
 import {
-    Button,
+    ActionButton,
+    ExampleButton,
+    ExampleItem,
+    ExampleListContainer,
+    FormContainer,
+    TextField
+} from './styleds/exampleList.styles.ts';
+import {
     ButtonContainer,
+    CategoryActions,
     CategoryTitle,
     DeleteButton,
     ErrorMessage,
-    FormContainer,
-    InputField,
     List
 } from './styleds/exampleListCustom.styles.ts';
 
@@ -69,17 +74,17 @@ export default function ExampleListCustom({
     return (
         <ExampleListContainer>
             <ButtonContainer>
-                <Button type="button" onClick={toggleEditing}>
+                <ActionButton type="button" onClick={toggleEditing}>
                     {isEditing ? textExamples.textSaveEdit : textExamples.textEdit}
-                </Button>
+                </ActionButton>
                 {isEditing ? (
-                    <Button type="button" onClick={() => setOpenForm({type: 'category'})}>
+                    <ActionButton type="button" onClick={() => setOpenForm({type: 'category'})}>
                         {textExamples.textAddCategory}
-                    </Button>
+                    </ActionButton>
                 ) : (
                     <>
-                        <Button type="button" onClick={restoreAll}>{textExamples.textAllExamples}</Button>
-                        <Button type="button" onClick={clear}>{textExamples.textClean}</Button>
+                        <ActionButton type="button" onClick={restoreAll}>{textExamples.textAllExamples}</ActionButton>
+                        <ActionButton type="button" onClick={clear}>{textExamples.textClean}</ActionButton>
                     </>
                 )}
             </ButtonContainer>
@@ -103,13 +108,13 @@ export default function ExampleListCustom({
                     <CategoryTitle>
                         {category.category}
                         {isEditing && (
-                            <div>
-                                <Button
+                            <CategoryActions>
+                                <ActionButton
                                     type="button"
                                     onClick={() => setOpenForm({type: 'item', categoryId: category.id})}
                                 >
                                     {textExamples.textAddItem}
-                                </Button>
+                                </ActionButton>
                                 <DeleteButton
                                     type="button"
                                     aria-label={`${textExamples.textDelete}: ${category.category}`}
@@ -117,7 +122,7 @@ export default function ExampleListCustom({
                                 >
                                     ×
                                 </DeleteButton>
-                            </div>
+                            </CategoryActions>
                         )}
                     </CategoryTitle>
 
@@ -157,7 +162,7 @@ export default function ExampleListCustom({
             ))}
 
             <FormContainer>
-                <InputField
+                <TextField
                     type="text"
                     placeholder={textExamples.textCategoryName}
                     aria-label={textExamples.textCategoryName}
@@ -167,7 +172,7 @@ export default function ExampleListCustom({
                         setErrorMessage('');
                     }}
                 />
-                <Button type="button" onClick={handleRandom}>{textExamples.textRandom}</Button>
+                <ActionButton type="button" onClick={handleRandom}>{textExamples.textRandom}</ActionButton>
             </FormContainer>
             {errorMessage && <ErrorMessage role="alert">{errorMessage}</ErrorMessage>}
         </ExampleListContainer>

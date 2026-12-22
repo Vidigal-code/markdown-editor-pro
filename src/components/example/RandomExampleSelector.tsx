@@ -2,15 +2,8 @@ import {useState} from 'react';
 import translations from '../../assets/lang/index.ts';
 import type {ExampleListProps} from '../../type/Interface.ts';
 import {pickRandom} from '../../utils/random.ts';
-import {
-    Button,
-    Input,
-    InputGroup,
-    Message,
-    SelectedExample,
-    SelectorContainer,
-    Title
-} from './styleds/randomExampleSelector.styles.ts';
+import {ActionButton, FormContainer, TextField} from './styleds/exampleList.styles.ts';
+import {Message, SelectedExample, SelectorContainer, Title} from './styleds/randomExampleSelector.styles.ts';
 
 interface SelectionResult {
     message: string;
@@ -48,28 +41,28 @@ export default function RandomExampleSelector({examples, onSelect, language}: Re
 
     return (
         <SelectorContainer>
-            <InputGroup>
-                <Input
+            <FormContainer>
+                <TextField
                     type="text"
                     placeholder={textExamples.textCategoryName}
                     aria-label={textExamples.textCategoryName}
                     value={categoryInput}
                     onChange={(event) => setCategoryInput(event.target.value)}
                 />
-            </InputGroup>
-            <Button type="button" onClick={handleRandomSelect} disabled={examples.length === 0}>
-                {textExamples.textRandom}
-            </Button>
+                <ActionButton type="button" onClick={handleRandomSelect} disabled={examples.length === 0}>
+                    {textExamples.textRandom}
+                </ActionButton>
 
-            {result && <Message role="status" $isError={result.isError}>{result.message}</Message>}
+                {result && <Message role="status" $isError={result.isError}>{result.message}</Message>}
 
-            {result?.selected && (
-                <SelectedExample>
-                    <Title>{textExamples.textSelected} : {result.selected.title}</Title>
-                    <div>{textExamples.textCategory} : {result.selected.category}</div>
-                    <div>ID: {result.selected.id}</div>
-                </SelectedExample>
-            )}
+                {result?.selected && (
+                    <SelectedExample>
+                        <Title>{textExamples.textSelected} : {result.selected.title}</Title>
+                        <div>{textExamples.textCategory} : {result.selected.category}</div>
+                        <div>ID: {result.selected.id}</div>
+                    </SelectedExample>
+                )}
+            </FormContainer>
         </SelectorContainer>
     );
 }

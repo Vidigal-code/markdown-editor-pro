@@ -1,4 +1,5 @@
 import styled from 'styled-components';
+import {COMPACT_SCREEN_QUERY} from './config/mediaQueries.ts';
 
 
 export const Container = styled.div<{ $isFocusMode?: boolean }>`
@@ -74,7 +75,7 @@ export const ToolbarContainer = styled.div`
     flex-wrap: wrap;
     gap: 16px;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
     width: 100%;
 
     @media ${mediaQueries.tablet} {
@@ -188,6 +189,10 @@ export const Input = styled.input`
         font-size: 12px;
     }
 
+    @media ${COMPACT_SCREEN_QUERY} {
+        text-align: center;
+    }
+
     &:focus {
         border-color: ${({theme}) => theme.primary};
         outline: none;
@@ -258,28 +263,21 @@ export const SecondaryButton = styled(PrimaryButton)`
 
 
 export const ButtonRendererView = styled(PrimaryButton)`
-    flex: 1 1 calc(25% - 9px); 
-    padding: 12px;
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    flex: 1 1 calc(25% - 9px);
     min-width: 100px;
+    min-height: 40px;
+    padding: 8px 12px;
+    font-size: 14px;
 
     @media ${mediaQueries.tablet} {
-        flex: 1 1 calc(50% - 6px); 
-        padding: 10px;
+        flex: 1 1 calc(50% - 6px);
+        min-height: 40px;
+        padding: 8px 12px;
     }
 
     @media ${mediaQueries.phone} {
-        flex: 1 1 100%; 
-        padding: 10px;
-        width: 100%;
-    }
-
-    @media ${mediaQueries.fold} {
-        padding: 8px;
-        border-radius: 6px;
+        flex: 1 1 100%;
+        font-size: 14px;
     }
 `;
 

@@ -15,6 +15,9 @@ export interface TranslationData {
     textAdvancedOptions: string;
     textNormalOptions: string;
     textOptions: string;
+    textLanguage: string;
+    textTheme: string;
+    textClose: string;
     textFocusMode: string;
     textLightMode: string;
     textDarkMode: string;

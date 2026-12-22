@@ -1,4 +1,6 @@
 import styled from 'styled-components';
+import {COMPACT_SCREEN_QUERY} from '../../../config/mediaQueries.ts';
+import {ActionButton} from './exampleList.styles.ts';
 
 export const CategoryTitle = styled.h3`
     color: ${(props) => props.theme.text};
@@ -7,9 +9,14 @@ export const CategoryTitle = styled.h3`
     border-bottom: 1px solid ${(props) => props.theme.secondary};
     font-size: 1.1em;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     width: 90%;
+
+    @media ${COMPACT_SCREEN_QUERY} {
+        flex-direction: column;
+        gap: 8px;
+    }
 `;
 
 export const List = styled.ul`
@@ -19,67 +26,42 @@ export const List = styled.ul`
     width: 90%;
 `;
 
-export const Button = styled.button`
-    background-color: ${(props) => props.theme.primary};
-    color: ${({theme}) => theme.onPrimary};
-    border: none;
-    border-radius: 4px;
-    padding: 5px 10px;
-    cursor: pointer;
-    font-size: 0.8em;
-    margin-left: 5px;
-    text-align: center;
-
-    &:hover {
-        opacity: 0.9;
-    }
-`;
-
-export const DeleteButton = styled(Button)`
-    background-color: ${({theme}) => theme.error};
+export const DeleteButton = styled(ActionButton)`
+    flex: 0 0 40px;
+    width: 40px;
+    padding: 0;
+    background: ${({theme}) => theme.error};
     color: ${({theme}) => theme.onError};
-    padding: 2px 5px;
-    font-size: 0.7em;
+    font-size: 18px;
 `;
 
-export const InputField = styled.input`
-    padding: 2px;
-    margin: 5px auto;
-    border: 1px solid ${(props) => props.theme.border};
-    border-radius: 4px;
-    background-color: ${(props) => props.theme.background};
-    color: ${(props) => props.theme.text};
-    width: 90%;
-    display: block;
-    text-align: center;
+export const CategoryActions = styled.div`
+    display: flex;
+    gap: 8px;
+    width: 180px;
+    margin-left: auto;
 
-    &:focus {
-        border-color: ${({theme}) => theme.primary};
-        outline: none;
-        box-shadow: 0 0 0 2px ${({theme}) => theme.primary};
+    @media ${COMPACT_SCREEN_QUERY} {
+        margin-left: 0;
     }
-`;
-
-export const FormContainer = styled.div`
-    margin: 15px auto;
-    padding: 10px;
-    border-radius: 4px;
-    width: 90%;
-    text-align: center;
 `;
 
 export const FormTitle = styled.h4`
     color: ${(props) => props.theme.text};
-    margin: 0 0 10px 0;
+    margin: 0;
     text-align: center;
 `;
 
+/** Splits the row evenly, so every button has the same width and height. */
 export const ButtonContainer = styled.div`
-    flex-wrap: wrap;
-    display: flex;
-    justify-content: center;
-    margin-top: 10px;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
     gap: 10px;
+
+    @media (max-width: 640px) {
+        grid-auto-flow: row;
+    }
 `;
 
 export const ErrorMessage = styled.div`

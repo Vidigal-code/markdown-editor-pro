@@ -1,5 +1,6 @@
 import {useState} from 'react';
-import {Button, ButtonContainer, FormContainer, FormTitle, InputField} from './styleds/exampleListCustom.styles.ts';
+import {ActionButton, FormContainer, TextField} from './styleds/exampleList.styles.ts';
+import {ButtonContainer, FormTitle} from './styleds/exampleListCustom.styles.ts';
 
 interface InlineFormProps {
     title: string;
@@ -28,7 +29,7 @@ export default function InlineForm({
     return (
         <FormContainer>
             <FormTitle>{title}</FormTitle>
-            <InputField
+            <TextField
                 type="text"
                 placeholder={placeholder}
                 aria-label={placeholder}
@@ -36,8 +37,8 @@ export default function InlineForm({
                 onChange={(event) => setValue(event.target.value)}
             />
             <ButtonContainer>
-                <Button type="button" onClick={handleSubmit}>{submitLabel}</Button>
-                <Button type="button" onClick={onCancel}>{cancelLabel}</Button>
+                <ActionButton type="button" onClick={handleSubmit}>{submitLabel}</ActionButton>
+                <ActionButton type="button" onClick={onCancel}>{cancelLabel}</ActionButton>
             </ButtonContainer>
         </FormContainer>
     );

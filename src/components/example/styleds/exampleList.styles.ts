@@ -7,6 +7,7 @@ export const ExampleListContainer = styled.div`
     overflow-y: auto;
     background: ${(props) => props.theme.background};
     text-align: center;
+    scrollbar-gutter: stable both-edges;
     scrollbar-width: thin;
     scrollbar-color: ${(props) => props.theme.scrollbarThumb} ${(props) => props.theme.scrollbarTrack};
 
@@ -38,6 +39,11 @@ export const List = styled.ul`
 `;
 
 export const ExampleItem = styled.li`
+    /* Balances the delete button, so the title stays centered. */
+    &:has(button + button) {
+        padding-left: 40px;
+    }
+
     display: flex;
     align-items: center;
     margin: 4px 0;
@@ -52,11 +58,63 @@ export const ExampleItem = styled.li`
 
 export const ExampleButton = styled.button`
     flex: 1;
-    padding: 8px 12px 8px 20px;
+    padding: 8px 12px;
     border: none;
     background: transparent;
     color: ${({theme}) => theme.text};
     font: inherit;
     font-size: 0.9em;
     cursor: pointer;
+`;
+
+export const ActionButton = styled.button`
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background: ${({theme}) => theme.primary};
+    color: ${({theme}) => theme.onPrimary};
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+
+    &:hover:not(:disabled) {
+        filter: brightness(1.1);
+    }
+
+    &:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+    }
+`;
+
+export const TextField = styled.input`
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 12px;
+    border: 1px solid ${({theme}) => theme.border};
+    border-radius: 6px;
+    background: ${({theme}) => theme.background};
+    color: ${({theme}) => theme.text};
+    font-family: inherit;
+    font-size: 14px;
+    text-align: center;
+
+    &:focus {
+        border-color: ${({theme}) => theme.primary};
+        outline: none;
+        box-shadow: 0 0 0 2px ${({theme}) => theme.primary};
+    }
+`;
+
+export const FormContainer = styled.div`
+    display: grid;
+    gap: 10px;
+    margin: 15px 0;
+    text-align: center;
 `;

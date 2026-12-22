@@ -39,6 +39,10 @@ export const GlobalStyles = createGlobalStyle`
         overflow-x: hidden;
     }
 
+    body:has(dialog[open]) {
+        overflow: hidden;
+    }
+
     #root {
         width: 100%;
         min-height: 100vh;

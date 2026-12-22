@@ -1,4 +1,5 @@
 import styled from 'styled-components';
+import {COMPACT_SCREEN_QUERY} from '../../../config/mediaQueries.ts';
 
 export const DropdownContainer = styled.div`
     position: relative;
@@ -36,8 +37,14 @@ export const DropdownToggle = styled.button`
     color: ${({theme}) => theme.text};
     border: 2px solid ${({theme}) => theme.text};
 
+    @media ${COMPACT_SCREEN_QUERY} {
+        position: relative;
+        justify-content: center;
+        padding: 8px 40px;
+    }
+
     @media screen and (max-width: 280px) {
-        padding: 6px 12px;
+        padding: 6px 32px;
         font-size: 14px;
         height: 40px;
     }
@@ -52,6 +59,11 @@ export const DropdownArrow = styled.span<{ $isOpen: boolean }>`
     transform: ${({$isOpen}) => ($isOpen ? 'rotate(180deg)' : 'rotate(0)')};
     transition: transform 0.3s ease;
     margin-left: 10px;
+
+    @media ${COMPACT_SCREEN_QUERY} {
+        position: absolute;
+        right: 16px;
+    }
 
     ${DropdownToggle}:hover & {
         border-top-color: ${({theme}) => theme.primary};

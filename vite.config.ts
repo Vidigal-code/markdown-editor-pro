@@ -6,10 +6,12 @@ export default defineConfig({
   base: '/markdown-editor-pro/',
   test: {
     environment: 'jsdom',
+    setupFiles: './src/test/setup.ts',
     // Role queries over the whole app are slow in jsdom on busy machines.
     testTimeout: 20_000,
     coverage: {
       include: ['src/**/*.{ts,tsx}'],
+      exclude: ['src/test/**'],
       reporter: ['text', 'lcov'],
     },
   },

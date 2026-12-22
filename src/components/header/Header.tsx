@@ -80,15 +80,28 @@ export default function Header({
             <Title>Markdown Editor Pro</Title>
             <nav>
                 <ControlsContainer>
-                    <Dropdown label={langData.menu[language]} options={languageItems} selectedId={language}/>
+                    <Dropdown
+                        title={langData.textLanguage}
+                        closeLabel={langData.textClose}
+                        label={langData.menu[language]}
+                        options={languageItems}
+                        selectedId={language}
+                    />
                     {!getHideThemeSelector() && (
                         <Dropdown
+                            title={langData.textTheme}
+                            closeLabel={langData.textClose}
                             label={layoutOptions.find(({id}) => id === selectedLayoutId)?.name ?? selectedLayoutId}
                             options={layoutItems}
                             selectedId={selectedLayoutId}
                         />
                     )}
-                    <Dropdown label={langData.textOptions} options={optionItems}/>
+                    <Dropdown
+                        title={langData.textOptions}
+                        closeLabel={langData.textClose}
+                        label={langData.textOptions}
+                        options={optionItems}
+                    />
                 </ControlsContainer>
             </nav>
         </HeaderContainer>
